@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-28T14:16:45.151384+03:00",
-  "date": "2026-11-28",
+  "last_updated": "2026-11-29T00:59:59.853141+03:00",
+  "date": "2026-11-29",
   "total_cities_with_menu": 81,
   "sources": [
     "kykyemek",
@@ -11,14 +11,13 @@
     "ankara": {
       "city": "Ankara",
       "city_slug": "ankara",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
-          "Haşlanmış Yumurta+Domates+Salatalık",
-          "Patates Kızartması",
-          "Peynirli",
-          "Ispanaklı Börek",
-          "Labne Peynir",
+          "Menemen",
+          "Mücver",
+          "Sosisli Milföy Börek",
+          "Beyaz Peynir",
           "Siyah",
           "Yeşil Zeytin",
           "500 ml Su",
@@ -30,13 +29,17 @@
       },
       "dinner": {
         "items": [
-          "Mercimek Çorbası",
-          "Kremalı Havuç Çorba",
-          "Tas Kebabı",
-          "Kuşbaşı Tavuk Tava",
-          "Mantar Sote",
-          "Arpa Şehriye Pilavı",
-          "Yoğurt",
+          "Tarhana Çorba",
+          "Köz Biber Çorba",
+          "Çıtır Tavuk Burger (80-100 Gr Hamburger Ekmeği İçerisinde Domates, Marul, Kornişon Turşu İle)",
+          "Halep Dolma +Yoğurt",
+          "Çıtır Tavuk Burger",
+          "(80-100 Gr Hamburger Ekmeği İçerisinde Domates, Marul, Kornişon Turşu İle)",
+          "Halep Dolma",
+          "+Yoğurt",
+          "Patates Kızartması",
+          "Ayran",
+          "Meyve Suyu",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -48,13 +51,13 @@
     "antalya": {
       "city": "Antalya",
       "city_slug": "antalya",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
-          "Menemen(Yumurtasız)",
-          "Kavurmalı Yumurta",
-          "Peynirli Sigara Böreği",
-          "Labne Peynir",
+          "Haşlanmış Yumurta",
+          "Patates Kızartması",
+          "Kaşarlı Milföy Börek",
+          "Beyaz Peynir",
           "Siyah",
           "Yeşil Zeytin",
           "500 ml Su",
@@ -66,14 +69,12 @@
       },
       "dinner": {
         "items": [
-          "Köylü Çorba",
-          "Ayran Aşı Çorba",
-          "Et-Tavuk Döner +Marul+Domates",
-          "Bezelye Yemeği",
-          "Et-Tavuk Döner",
-          "+Marul+Domates",
-          "Meyhane Pilavı",
-          "Ayran",
+          "Ezogelin Çorba",
+          "Brokoli Çorba",
+          "Tavuk Sote",
+          "Biber Dolma",
+          "Salçalı Yüksük Makarna",
+          "Rus Salatası",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -85,14 +86,13 @@
     "bolu": {
       "city": "Bolu",
       "city_slug": "bolu",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
-          "Haşlanmış Yumurta+Domates+Salatalık",
-          "Cevizli Acuka",
-          "Peynirli",
-          "Ispanaklı Börek",
-          "Labne Peynir",
+          "Menemen",
+          "Patates Kızartması",
+          "Peynirli Milföy Böreği",
+          "Beyaz Peynir",
           "Siyah",
           "Yeşil Zeytin",
           "500 ml Su",
@@ -104,13 +104,12 @@
       },
       "dinner": {
         "items": [
-          "Ezogelin Çorba",
-          "Anadolu Çorba",
-          "Orman Kebabı",
-          "Tavuk Fajita",
-          "Sebze Kiş",
-          "Şehriyeli Bulgur Pilavı",
-          "Yoğurt",
+          "Mercimek Çorbası",
+          "Yayla Çorbası",
+          "Fırın Tavuk",
+          "Mantar Sote",
+          "Erişte",
+          "Kuru Cacık",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -122,14 +121,13 @@
     "burdur": {
       "city": "Burdur",
       "city_slug": "burdur",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
-          "Haşlanmış Yumurta+Domates-Salatalık",
-          "Sosis Kızartması",
-          "Peynirli",
-          "Ispanaklı Börek",
-          "Labne Peynir",
+          "Menemen",
+          "Patates Kızartması",
+          "Milföy Börek",
+          "Beyaz Peynir",
           "Siyah",
           "Yeşil Zeytin",
           "500 ml Su",
@@ -141,12 +139,14 @@
       },
       "dinner": {
         "items": [
-          "Mercimek Çorbası",
-          "Tutmaç Çorba",
-          "Çökertme Kebabı",
-          "İmam Bayıldı",
-          "Şehriyeli Bulgur Pilavı",
-          "Karışık Salata",
+          "Yayla Çorbası",
+          "Erişteli Yeşil Mercimek Çorbası",
+          "Tavuk Şiş",
+          "Karnabahar Kızartması +Yoğurt",
+          "Karnabahar Kızartması",
+          "+Yoğurt",
+          "Soslu Makarna",
+          "Acılı Ezme",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -158,14 +158,13 @@
     "canakkale": {
       "city": "Çanakkale",
       "city_slug": "canakkale",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
-          "Haşlanmış Yumurta+Domates+Salatalık",
-          "Sosis Kızartması",
-          "Peynirli",
-          "Ispanaklı Börek",
-          "Labne Peynir",
+          "Menemen",
+          "Patates Kızartması",
+          "Kaşarlı Milföy Börek",
+          "Beyaz Peynir",
           "Siyah",
           "Yeşil Zeytin",
           "500 ml Su",
@@ -177,15 +176,18 @@
       },
       "dinner": {
         "items": [
-          "Salçalı Şehriye Çorba",
-          "Sebze Çorbası",
-          "Çökertme Kebabı",
-          "Tavuk Çökertme",
-          "Mücver +Yoğurt",
-          "Mücver",
+          "Ezogelin Çorba",
+          "Tarhana Çorba",
+          "Izgara Tavuk +Garnitür",
+          "Biber Dolma +Yoğurt",
+          "Izgara Tavuk",
+          "+Garnitür",
+          "Biber Dolma",
           "+Yoğurt",
-          "Salçalı Bulgur Pilavı",
-          "Çikolatalı Kremşantili Pasta",
+          "Makarna (Sos Çeşitleri)",
+          "Makarna",
+          "(Sos Çeşitleri)",
+          "Çiğ Köfte",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -197,14 +199,13 @@
     "diyarbakir": {
       "city": "Diyarbakır",
       "city_slug": "diyarbakir",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
-          "Haşlanmış Yumurta+Domates+Salatalık",
-          "Menemen(Yumurtasız)",
-          "Peynirli",
-          "Ispanaklı Börek",
-          "Labne Peynir",
+          "Menemen",
+          "Patates Kızartması",
+          "Milföy Börek",
+          "Beyaz Peynir",
           "Siyah",
           "Yeşil Zeytin",
           "500 ml Su",
@@ -216,13 +217,12 @@
       },
       "dinner": {
         "items": [
-          "Mercimek Çorbası",
-          "Yüksük Çorbası",
-          "Çökertme Kebabı",
-          "Tavuk Döner",
-          "Etsiz Güveç",
-          "Salçalı Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba",
+          "Yayla Çorbası",
+          "Tavuk Baget Haşlama",
+          "Karışık Dolma",
+          "Garnitürlü Yoğurtlu Makarna",
+          "Acılı Ezme",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -234,14 +234,13 @@
     "erzincan": {
       "city": "Erzincan",
       "city_slug": "erzincan",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
-          "Haşlanmış Yumurta+Domates-Salatalık",
-          "Pişi",
-          "Peynirli",
-          "Ispanaklı Börek",
-          "Labne Peynir",
+          "Menemen",
+          "Patates Kızartması",
+          "Milföy Börek",
+          "Beyaz Peynir",
           "Siyah",
           "Yeşil Zeytin",
           "500 ml Su",
@@ -253,13 +252,13 @@
       },
       "dinner": {
         "items": [
-          "Erişteli Yeşil Mercimek Çorbası",
-          "Yoğurtlu Anadolu Çorba",
-          "Tas Kebabı",
-          "Şinitzel",
-          "Bezelye Yemeği",
-          "Pirinç Pilavı",
-          "Yoğurt",
+          "Cennet Çorba",
+          "Sebze Çorbası",
+          "Tavuk Kavurma",
+          "Karnıyarık",
+          "Karnabahar Yemeği",
+          "Makarna",
+          "Havuç Tarator",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -271,14 +270,13 @@
     "erzurum": {
       "city": "Erzurum",
       "city_slug": "erzurum",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
-          "Haşlanmış Yumurta+Domates+Salatalık",
-          "Erzurum Pastası",
-          "Peynirli",
-          "Ispanaklı Börek",
-          "Labne Peynir",
+          "Menemen",
+          "Şehriye Salatası",
+          "Çikolatalı Milföy Börek",
+          "Beyaz Peynir",
           "Siyah",
           "Yeşil Zeytin",
           "500 ml Su",
@@ -290,15 +288,14 @@
       },
       "dinner": {
         "items": [
-          "Mahluta Çorba",
-          "Brokoli Çorba",
-          "Et Haşlama",
-          "Fırında Tavuk Fileto +Fırında Domates+Biber",
-          "Mevsim Türlü",
-          "Fırında Tavuk Fileto",
-          "+Fırında Domates+Biber",
-          "Meyane Pilavı",
-          "Yoğurt",
+          "Mercimek Çorbası",
+          "Köz Biber Çorba",
+          "Tavuk Döner +Patates Kızartması",
+          "Bezelye Yemeği",
+          "Tavuk Döner",
+          "+Patates Kızartması",
+          "Arpa Şehriyeli Pirinç Pilavı",
+          "Ayran",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -310,34 +307,33 @@
     "eskisehir": {
       "city": "Eskişehir",
       "city_slug": "eskisehir",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
-          "Haşlanmış Yumurta+Domates+Salatalık",
-          "Patates Kavurması",
-          "Peynirli",
-          "Ispanaklı Börek",
-          "Labne Peynir",
+          "Menemen",
+          "Patates Kızartması",
+          "Çikolatalı Milföy Börek",
+          "Beyaz Peynir",
           "Siyah",
           "Yeşil Zeytin",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
-        "calories": 850,
+        "calories": 840,
         "source": "kykyemek",
         "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Eskişehir?city=Eski%C5%9Fehir&mealType=false&hidePast=false&monthShift=0"
       },
       "dinner": {
         "items": [
-          "Yayla Çorbası",
-          "Mahluta Çorba",
-          "Çoban Kavurma",
-          "Kemiksiz Tavuk Pirzola +Karışık Sebze Garnitür",
-          "Etsiz Bezelye Yemeği",
-          "Kemiksiz Tavuk Pirzola",
-          "+Karışık Sebze Garnitür",
-          "Salçalı Bulgur Pilavı",
-          "Yoğurt",
+          "Şehriye Çorbası",
+          "Mercimek Çorbası",
+          "Tavuk Fajita",
+          "Ispanak Yemeği +Yoğurt",
+          "Ispanak Yemeği",
+          "+Yoğurt",
+          "Fırın Makarna",
+          "Etsiz Çiğ Köfte",
+          "Kısır",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -349,14 +345,13 @@
     "gaziantep": {
       "city": "Gaziantep",
       "city_slug": "gaziantep",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
-          "Haşlanmış Yumurta+Domates+Salatalık",
-          "Sigara Böreği",
-          "Peynirli",
-          "Ispanaklı Börek",
-          "Labne Peynir",
+          "Menemen",
+          "Patates Kızartması",
+          "Milföy Börek",
+          "Beyaz Peynir",
           "Siyah",
           "Yeşil Zeytin",
           "500 ml Su",
@@ -368,12 +363,14 @@
       },
       "dinner": {
         "items": [
-          "Süzme Mercimek Çorba",
-          "Salçalı Tarhana Çorbası",
-          "Et Sote",
-          "Barbunya Pilaki",
-          "Arpa Şehriyeli Pirinç Pilavı",
-          "Cacık",
+          "Terbiyeli Mercimek Çorba",
+          "Kremalı Mısır Çorbası",
+          "Fırında Tavuk Pirzola (Pişmiş Domates, Biber Ve Soğan Piyazı İle)",
+          "Ekşili Ufak Köfte",
+          "Fırında Tavuk Pirzola",
+          "(Pişmiş Domates, Biber Ve Soğan Piyazı İle)",
+          "Soslu Spagetti",
+          "Yoğurtlu Köz Biber Salatası",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -385,14 +382,13 @@
     "isparta": {
       "city": "Isparta",
       "city_slug": "isparta",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
-          "Haşlanmış Yumurta+Domates+Salatalık",
-          "Salçalı Ve Kekik Soslu Sucuk",
-          "Peynirli",
-          "Ispanaklı Börek",
-          "Labne Peynir",
+          "Menemen",
+          "Patates Kızartması",
+          "Peynirli Milföy Böreği",
+          "Beyaz Peynir",
           "Siyah",
           "Yeşil Zeytin",
           "500 ml Su",
@@ -404,13 +400,14 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası",
-          "Mercimek Çorbası",
-          "Macar Gulaş",
-          "Çıtır Tavuk Pane",
-          "Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba",
+          "Cennet Çorba",
+          "Kremalı Mantarlı Tavuk",
+          "Biber",
+          "Patlıcan",
+          "Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -422,33 +419,36 @@
     "istanbul": {
       "city": "İstanbul",
       "city_slug": "istanbul",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
-          "Haşlanmış Yumurta+Domates+Salatalık",
-          "Patates Salatası",
-          "Peynirli",
-          "Ispanaklı Börek",
-          "Labne Peynir",
+          "Menemen",
+          "Patates Kızartması",
+          "Çikolatalı Milföy Börek",
+          "Beyaz Peynir",
           "Siyah",
           "Yeşil Zeytin",
           "500 ml Su",
           "Çeyrek Ekmek",
           "Al Götür Menü"
         ],
-        "calories": 850,
+        "calories": 840,
         "source": "kykyemek",
         "source_url": "https://kykyemek.com/Menu/GetDailyMenu/İstanbul?city=%C4%B0stanbul&mealType=false&hidePast=false&monthShift=0"
       },
       "dinner": {
         "items": [
-          "Ezogelin Çorba",
-          "Mısır Çorba",
-          "Çiftlik Kebabı",
-          "Köri Soslu Tavuk",
-          "Ratatuy",
-          "Bulgur Pilavı",
-          "Cacık",
+          "Mercimek Çorbası",
+          "Toyga Çorba",
+          "Et Sote",
+          "Tavuk Kavurma +Haşlanmış Brokoli+Karnabahar+Havuç",
+          "Zeytinyağlı Havuçlu Kereviz Yemeği",
+          "Tavuk Kavurma",
+          "+Haşlanmış Brokoli+Karnabahar+Havuç",
+          "Makarna (Seçenekli Soslu)",
+          "Makarna",
+          "(Seçenekli Soslu)",
+          "Revani",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -460,14 +460,13 @@
     "izmir": {
       "city": "İzmir",
       "city_slug": "izmir",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
-          "Haşlanmış Yumurta+Domates+Salatalık",
-          "Pişi",
-          "Peynirli",
-          "Ispanaklı Börek",
-          "Labne Peynir",
+          "Menemen",
+          "Patates Kızartması",
+          "Milföy Börek",
+          "Beyaz Peynir",
           "Siyah",
           "Yeşil Zeytin",
           "500 ml Su",
@@ -479,15 +478,14 @@
       },
       "dinner": {
         "items": [
-          "Ezogelin Çorba",
-          "Sebze Çorbası",
-          "Et Sote",
-          "Tavuk Çöp Şiş +Köz Sebze+Lavaş",
-          "Karışık Kızartma",
-          "Tavuk Çöp Şiş",
-          "+Köz Sebze+Lavaş",
-          "Bulgur Pilavı",
-          "Yoğurt",
+          "Mercimek Çorbası",
+          "Yayla Çorbası",
+          "Soya Soslu Tavuk",
+          "Karnabahar Kızartma +Yoğurt",
+          "Karnabahar Kızartma",
+          "+Yoğurt",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -499,30 +497,32 @@
     "kahramanmaras": {
       "city": "Kahramanmaraş",
       "city_slug": "kahramanmaras",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
-          "Haşlanmış Yumurta+Domates-Salatalık",
-          "Soğanlı Çökelek Kavurması",
-          "Ispanaklı Börek",
-          "Labne Peynir",
+          "Menemen",
+          "Patates Kızartması",
+          "Karışık Pizza",
+          "Beyaz Peynir",
           "Siyah",
           "Yeşil Zeytin",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
-        "calories": 850,
+        "calories": 880,
         "source": "kykyemek",
         "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Kahramanmaraş?city=Kahramanmara%C5%9F&mealType=false&hidePast=false&monthShift=0"
       },
       "dinner": {
         "items": [
-          "Şehriye Çorbası",
-          "Terbiyeli Tavuk Çorba",
-          "Çoban Kavurma",
-          "Şakşuka",
-          "Mercimekli Bulgur Pilavı",
-          "Yoğurt",
+          "Süzme Mercimek Çorba",
+          "Mısır Çorba",
+          "Piliç Topkapı",
+          "Domates Soslu Karışık Kızartma",
+          "Mantı (Yoğurt+Sos)",
+          "Mantı",
+          "(Yoğurt+Sos)",
+          "Kısır",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -534,14 +534,13 @@
     "karabuk": {
       "city": "Karabük",
       "city_slug": "karabuk",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
-          "Haşlanmış Yumurta+Domates+Salatalık",
-          "Pankek",
-          "Peynirli",
-          "Ispanaklı Börek",
-          "Labne Peynir",
+          "Menemen",
+          "Patates Kızartması",
+          "Milföy Börek",
+          "Beyaz Peynir",
           "Siyah",
           "Yeşil Zeytin",
           "500 ml Su",
@@ -553,13 +552,12 @@
       },
       "dinner": {
         "items": [
-          "Ezogelin Çorba",
-          "Düğün Çorba",
-          "Et Sote",
-          "Köri Soslu Tavuk",
-          "Karışık Sebze Graten",
-          "Bulgur Pilavı",
-          "Yoğurt",
+          "Mercimek Çorbası",
+          "Domates Çorba",
+          "Tavuk Fajita",
+          "Izgara Köfte",
+          "Sade-Salçalı Makarna",
+          "Rus Salatası",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -571,14 +569,13 @@
     "kirklareli": {
       "city": "Kırklareli",
       "city_slug": "kirklareli",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
-          "Haşlanmış Yumurta+Domates+Salatalık",
-          "Kek",
-          "Peynirli",
-          "Ispanaklı Börek",
-          "Labne Peynir",
+          "Menemen",
+          "Patates Kızartması",
+          "Milföy Börek",
+          "Beyaz Peynir",
           "Siyah",
           "Yeşil Zeytin",
           "500 ml Su",
@@ -590,12 +587,14 @@
       },
       "dinner": {
         "items": [
-          "Mercimek Çorbası",
-          "Tarhana Çorba",
-          "Et Sote",
-          "Karışık Sebze Graten",
-          "Şehriyeli Pirinç Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba",
+          "Domates Çorba",
+          "Tavuk Şiş +Parmak Patates",
+          "Bezelye Yemeği",
+          "Tavuk Şiş",
+          "+Parmak Patates",
+          "Domatesli Bulgur Pilavı",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -607,14 +606,13 @@
     "konya": {
       "city": "Konya",
       "city_slug": "konya",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
-          "Haşlanmış Yumurta+Domates+Salatalık",
-          "Pişi",
-          "Peynirli",
-          "Ispanaklı Börek",
-          "Labne Peynir",
+          "Menemen",
+          "Patates Kızartması",
+          "Milföy Börek",
+          "Beyaz Peynir",
           "Siyah",
           "Yeşil Zeytin",
           "500 ml Su",
@@ -627,15 +625,16 @@
       },
       "dinner": {
         "items": [
-          "Arabaşı Çorba",
-          "Çeşmi Nigar Çorba",
-          "Et Sote",
-          "Çıtır Tavuk +Soğan Halkası+Patates Cips",
-          "Pırasa Yemeği",
-          "Çıtır Tavuk",
-          "+Soğan Halkası+Patates Cips",
-          "Sebzeli Bulgur Pilavı",
-          "Pembe Sultan",
+          "Domates Çorba",
+          "Toyga Çorba",
+          "Tavuk Pirzola +Karışık Salata",
+          "Karışık Kuru Dolma +Yoğurt",
+          "Tavuk Pirzola",
+          "+Karışık Salata",
+          "Karışık Kuru Dolma",
+          "+Yoğurt",
+          "Spagetti Napoliten",
+          "Ezme",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -647,14 +646,13 @@
     "nigde": {
       "city": "Niğde",
       "city_slug": "nigde",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
-          "Haşlanmış Yumurta+Domates+Salatalık",
-          "Söğüş(Domates+Salatalık+Biber+Havuç)",
-          "Peynirli",
-          "Ispanaklı Börek",
-          "Labne Peynir",
+          "Menemen",
+          "Patates Kızartması",
+          "Milföy Börek",
+          "Beyaz Peynir",
           "Siyah",
           "Yeşil Zeytin",
           "500 ml Su",
@@ -666,12 +664,12 @@
       },
       "dinner": {
         "items": [
-          "Mengen Çorba",
-          "Mısır Çorba",
-          "Terbiyeli Misket Köfte",
-          "Bamya Yemeği",
-          "Pirinç Pilavı",
-          "Mercimekli Köfte",
+          "Mercimek Çorbası",
+          "Toyga Çorba",
+          "Tavuk Fajita",
+          "Fellah Köfte",
+          "Salçalı Makarna",
+          "Yoğurt",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -683,14 +681,15 @@
     "sakarya": {
       "city": "Sakarya",
       "city_slug": "sakarya",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
-          "Haşlanmış Yumurta+Domates-Salatalık",
-          "Kızarmış Peynir Çubukları",
+          "Menemen",
+          "Patates Kızartması",
+          "Çikolatalı",
           "Peynirli",
-          "Ispanaklı Börek",
-          "Labne Peynir",
+          "Patatesli Milföy Börek",
+          "Beyaz Peynir",
           "Siyah",
           "Yeşil Zeytin",
           "500 ml Su",
@@ -703,13 +702,16 @@
       },
       "dinner": {
         "items": [
-          "Mercimek Çorbası",
-          "Tarhana Çorba",
-          "Antep Tava",
-          "Tavuk Sarma",
-          "Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Sebze Çorbası",
+          "Çeşmi Nigar Çorba",
+          "Piliç Roti +Elma Dilim Patates",
+          "Kaşarlı Köfte +Elma Dilim Patates",
+          "Karışık Kızartma",
+          "Piliç Roti",
+          "+Elma Dilim Patates",
+          "Kaşarlı Köfte",
+          "Salçalı Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -721,14 +723,13 @@
     "siirt": {
       "city": "Siirt",
       "city_slug": "siirt",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
-          "Haşlanmış Yumurta+Domates+Salatalık",
-          "Soslu Karışık Kızartma",
-          "Peynirli",
-          "Ispanaklı Börek",
-          "Labne Peynir",
+          "Menemen",
+          "Patates Kızartması",
+          "Milföy Börek",
+          "Beyaz Peynir",
           "Siyah",
           "Yeşil Zeytin",
           "500 ml Su",
@@ -740,12 +741,12 @@
       },
       "dinner": {
         "items": [
-          "Mercimek Çorbası",
-          "Ezogelin Çorba",
-          "Dana Kavurma",
-          "Bezelye Yemeği",
-          "Sade Pirinç Pilavı",
-          "Yeşil Elma",
+          "Tel Şehriye Çorba",
+          "Yayla Çorbası",
+          "Tavuk Sote",
+          "Karışık Kızartma",
+          "Kremalı Penne Makarna",
+          "Supangle",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -757,32 +758,30 @@
     "sivas": {
       "city": "Sivas",
       "city_slug": "sivas",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
-          "Haşlanmış Yumurta+Domates+Salatalık",
-          "Pişi",
-          "Peynirli",
-          "Ispanaklı Börek",
-          "Labne Peynir",
+          "Menemen",
+          "Patates Kızartması",
+          "Çikolatalı Milföy Börek",
+          "Beyaz Peynir",
           "Siyah",
           "Yeşil Zeytin",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
-        "calories": 850,
+        "calories": 840,
         "source": "kykyemek",
         "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Sivas?city=Sivas&mealType=false&hidePast=false&monthShift=0"
       },
       "dinner": {
         "items": [
-          "Ezogelin Çorba",
-          "Sebze Çorbası",
-          "Lavaşlı Et Tantuni",
-          "Lavaşlı Tavuk Tantuni",
-          "Bezelye Yemeği",
-          "Domatesli Bulgur Pilavı",
-          "Yoğurt",
+          "Süzme Mercimek Çorba",
+          "Domates Çorba",
+          "Mevsim Salata Garnili Tavuk Şinitzel",
+          "Pırasa Yemeği",
+          "Soslu Makarna",
+          "Çiğ Köfte",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -794,14 +793,13 @@
     "tokat": {
       "city": "Tokat",
       "city_slug": "tokat",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
-          "Haşlanmış Yumurta+Domates+Salatalık",
-          "Kırmızı Yeşil Biber Kızartma",
-          "Peynirli",
-          "Ispanaklı Börek",
-          "Labne Peynir",
+          "Menemen",
+          "Patates Kızartması",
+          "Sosisli Milföy Börek",
+          "Beyaz Peynir",
           "Siyah",
           "Yeşil Zeytin",
           "500 ml Su",
@@ -813,13 +811,17 @@
       },
       "dinner": {
         "items": [
-          "Mercimek Çorbası",
-          "Sebze Çorbası",
-          "Et Tantuni",
-          "Tavuk Tantuni",
-          "Biber Dolma",
-          "Mantı",
-          "Çiğ Köfte",
+          "Toyga Çorba",
+          "Şehriye Çorbası",
+          "Tavuk Kanat",
+          "İncik +Şehriye Salatası",
+          "Kabak Mücver +Yoğurt",
+          "İncik",
+          "+Şehriye Salatası",
+          "Kabak Mücver",
+          "+Yoğurt",
+          "Domatesli Makarna",
+          "Köz Patlıcan Salatası",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -831,14 +833,13 @@
     "trabzon": {
       "city": "Trabzon",
       "city_slug": "trabzon",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
-          "Haşlanmış Yumurta+Domates+Salatalık",
-          "Krep",
-          "Peynirli",
-          "Ispanaklı Börek",
-          "Labne Peynir",
+          "Menemen",
+          "Patates Kızartması",
+          "Milföy Böreği",
+          "Beyaz Peynir",
           "Siyah",
           "Yeşil Zeytin",
           "500 ml Su",
@@ -850,18 +851,18 @@
       },
       "dinner": {
         "items": [
-          "Ezogelin Çorba",
-          "Mantar Çorba",
-          "Çoban Kavurma +Küp Patates Kız.",
-          "Fırında Tavuk Baget Yemeği",
-          "Taze Fasulye Yemeği",
-          "Çoban Kavurma",
-          "+Küp Patates Kız.",
-          "Sebzeli Bulgur Pilavı",
-          "Penne Makarna (Sos Seçeneği İle)",
-          "Penne Makarna",
-          "(Sos Seçeneği İle)",
-          "Yoğurt",
+          "Mercimek Çorbası",
+          "Yüksük Çorbası",
+          "Tavuk Pirzola +Patates Kız.",
+          "Orman Kebabı",
+          "İmam Bayıldı",
+          "Tavuk Pirzola",
+          "+Patates Kız.",
+          "Pirinç Pilavı",
+          "Makarna (Seçenekli Soslu)",
+          "Makarna",
+          "(Seçenekli Soslu)",
+          "Havuç Tarator",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -873,14 +874,13 @@
     "usak": {
       "city": "Uşak",
       "city_slug": "usak",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
-          "Haşlanmış Yumurta+Domates+Salatalık",
-          "Peksemet",
-          "Peynirli",
-          "Ispanaklı Börek",
-          "Labne Peynir",
+          "Menemen",
+          "Patates Kızartması",
+          "Milföy Börek",
+          "Beyaz Peynir",
           "Siyah",
           "Yeşil Zeytin",
           "500 ml Su",
@@ -892,13 +892,12 @@
       },
       "dinner": {
         "items": [
-          "Ezogelin Çorba",
-          "Mısır Çorba",
-          "Tas Kebabı",
-          "Tavuk Fajita",
-          "Mevsim Türlü",
-          "Pirinç Pilavı",
-          "Yoğurt",
+          "Mantar Çorba",
+          "Tarhana Çorba",
+          "Soslu Tavuk Izgara",
+          "Kabak Kalye",
+          "Salçalı Makarna",
+          "Havuç Tarator",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -910,7 +909,7 @@
     "bursa": {
       "city": "Bursa",
       "city_slug": "bursa",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta",
@@ -942,7 +941,7 @@
     "samsun": {
       "city": "Samsun",
       "city_slug": "samsun",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta",
@@ -973,7 +972,7 @@
     "kayseri": {
       "city": "Kayseri",
       "city_slug": "kayseri",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta",
@@ -1003,7 +1002,7 @@
     "adana": {
       "city": "Adana",
       "city_slug": "adana",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta",
@@ -1034,7 +1033,7 @@
     "kocaeli": {
       "city": "Kocaeli",
       "city_slug": "kocaeli",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta",
@@ -1065,7 +1064,7 @@
     "denizli": {
       "city": "Denizli",
       "city_slug": "denizli",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta",
@@ -1096,7 +1095,7 @@
     "mugla": {
       "city": "Muğla",
       "city_slug": "mugla",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta",
@@ -1127,7 +1126,7 @@
     "balikesir": {
       "city": "Balıkesir",
       "city_slug": "balikesir",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta",
@@ -1157,7 +1156,7 @@
     "adiyaman": {
       "city": "Adıyaman",
       "city_slug": "adiyaman",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -1172,10 +1171,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -1187,7 +1186,7 @@
     "afyonkarahisar": {
       "city": "Afyonkarahisar",
       "city_slug": "afyonkarahisar",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -1202,10 +1201,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -1217,7 +1216,7 @@
     "agri": {
       "city": "Ağrı",
       "city_slug": "agri",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -1232,10 +1231,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -1247,7 +1246,7 @@
     "aksaray": {
       "city": "Aksaray",
       "city_slug": "aksaray",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -1262,10 +1261,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -1277,7 +1276,7 @@
     "amasya": {
       "city": "Amasya",
       "city_slug": "amasya",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -1292,10 +1291,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -1307,7 +1306,7 @@
     "ardahan": {
       "city": "Ardahan",
       "city_slug": "ardahan",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -1322,10 +1321,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -1337,7 +1336,7 @@
     "artvin": {
       "city": "Artvin",
       "city_slug": "artvin",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -1352,10 +1351,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -1367,7 +1366,7 @@
     "aydin": {
       "city": "Aydın",
       "city_slug": "aydin",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -1382,10 +1381,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -1397,7 +1396,7 @@
     "bartin": {
       "city": "Bartın",
       "city_slug": "bartin",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -1412,10 +1411,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -1427,7 +1426,7 @@
     "batman": {
       "city": "Batman",
       "city_slug": "batman",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -1442,10 +1441,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -1457,7 +1456,7 @@
     "bayburt": {
       "city": "Bayburt",
       "city_slug": "bayburt",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -1472,10 +1471,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -1487,7 +1486,7 @@
     "bilecik": {
       "city": "Bilecik",
       "city_slug": "bilecik",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -1502,10 +1501,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -1517,7 +1516,7 @@
     "bingol": {
       "city": "Bingöl",
       "city_slug": "bingol",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -1532,10 +1531,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -1547,7 +1546,7 @@
     "bitlis": {
       "city": "Bitlis",
       "city_slug": "bitlis",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -1562,10 +1561,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -1577,7 +1576,7 @@
     "cankiri": {
       "city": "Çankırı",
       "city_slug": "cankiri",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -1592,10 +1591,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -1607,7 +1606,7 @@
     "corum": {
       "city": "Çorum",
       "city_slug": "corum",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -1622,10 +1621,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -1637,7 +1636,7 @@
     "duzce": {
       "city": "Düzce",
       "city_slug": "duzce",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -1652,10 +1651,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -1667,7 +1666,7 @@
     "edirne": {
       "city": "Edirne",
       "city_slug": "edirne",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -1682,10 +1681,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -1697,7 +1696,7 @@
     "elazig": {
       "city": "Elazığ",
       "city_slug": "elazig",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -1712,10 +1711,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -1727,7 +1726,7 @@
     "giresun": {
       "city": "Giresun",
       "city_slug": "giresun",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -1742,10 +1741,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -1757,7 +1756,7 @@
     "gumushane": {
       "city": "Gümüşhane",
       "city_slug": "gumushane",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -1772,10 +1771,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -1787,7 +1786,7 @@
     "hakkari": {
       "city": "Hakkâri",
       "city_slug": "hakkari",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -1802,10 +1801,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -1817,7 +1816,7 @@
     "hatay": {
       "city": "Hatay",
       "city_slug": "hatay",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -1832,10 +1831,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -1847,7 +1846,7 @@
     "igdir": {
       "city": "Iğdır",
       "city_slug": "igdir",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -1862,10 +1861,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -1877,7 +1876,7 @@
     "karaman": {
       "city": "Karaman",
       "city_slug": "karaman",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -1892,10 +1891,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -1907,7 +1906,7 @@
     "kars": {
       "city": "Kars",
       "city_slug": "kars",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -1922,10 +1921,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -1937,7 +1936,7 @@
     "kastamonu": {
       "city": "Kastamonu",
       "city_slug": "kastamonu",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -1952,10 +1951,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -1967,7 +1966,7 @@
     "kirikkale": {
       "city": "Kırıkkale",
       "city_slug": "kirikkale",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -1982,10 +1981,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -1997,7 +1996,7 @@
     "kirsehir": {
       "city": "Kırşehir",
       "city_slug": "kirsehir",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -2012,10 +2011,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -2027,7 +2026,7 @@
     "kilis": {
       "city": "Kilis",
       "city_slug": "kilis",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -2042,10 +2041,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -2057,7 +2056,7 @@
     "kutahya": {
       "city": "Kütahya",
       "city_slug": "kutahya",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -2072,10 +2071,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -2087,7 +2086,7 @@
     "malatya": {
       "city": "Malatya",
       "city_slug": "malatya",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -2102,10 +2101,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -2117,7 +2116,7 @@
     "manisa": {
       "city": "Manisa",
       "city_slug": "manisa",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -2132,10 +2131,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -2147,7 +2146,7 @@
     "mardin": {
       "city": "Mardin",
       "city_slug": "mardin",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -2162,10 +2161,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -2177,7 +2176,7 @@
     "mersin": {
       "city": "Mersin",
       "city_slug": "mersin",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -2192,10 +2191,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -2207,7 +2206,7 @@
     "mus": {
       "city": "Muş",
       "city_slug": "mus",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -2222,10 +2221,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -2237,7 +2236,7 @@
     "nevsehir": {
       "city": "Nevşehir",
       "city_slug": "nevsehir",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -2252,10 +2251,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -2267,7 +2266,7 @@
     "ordu": {
       "city": "Ordu",
       "city_slug": "ordu",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -2282,10 +2281,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -2297,7 +2296,7 @@
     "osmaniye": {
       "city": "Osmaniye",
       "city_slug": "osmaniye",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -2312,10 +2311,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -2327,7 +2326,7 @@
     "rize": {
       "city": "Rize",
       "city_slug": "rize",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -2342,10 +2341,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -2357,7 +2356,7 @@
     "sanliurfa": {
       "city": "Şanlıurfa",
       "city_slug": "sanliurfa",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -2372,10 +2371,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -2387,7 +2386,7 @@
     "sinop": {
       "city": "Sinop",
       "city_slug": "sinop",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -2402,10 +2401,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -2417,7 +2416,7 @@
     "sirnak": {
       "city": "Şırnak",
       "city_slug": "sirnak",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -2432,10 +2431,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -2447,7 +2446,7 @@
     "tekirdag": {
       "city": "Tekirdağ",
       "city_slug": "tekirdag",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -2462,10 +2461,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -2477,7 +2476,7 @@
     "tunceli": {
       "city": "Tunceli",
       "city_slug": "tunceli",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -2492,10 +2491,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -2507,7 +2506,7 @@
     "van": {
       "city": "Van",
       "city_slug": "van",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -2522,10 +2521,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -2537,7 +2536,7 @@
     "yalova": {
       "city": "Yalova",
       "city_slug": "yalova",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -2552,10 +2551,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -2567,7 +2566,7 @@
     "yozgat": {
       "city": "Yozgat",
       "city_slug": "yozgat",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -2582,10 +2581,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
@@ -2597,7 +2596,7 @@
     "zonguldak": {
       "city": "Zonguldak",
       "city_slug": "zonguldak",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "breakfast": {
         "items": [
           "Haşlanmış Yumurta / Omlet",
@@ -2612,10 +2611,10 @@
       },
       "dinner": {
         "items": [
-          "Yüksük Çorbası / Mercimek Çorbası",
-          "Macar Gulaş / Çıtır Tavuk Pane / Taze Fasulye Yemeği",
-          "Sebzeli Bulgur Pilavı",
-          "Yoğurt",
+          "Ezogelin Çorba / Cennet Çorba",
+          "Kremalı Mantarlı Tavuk / Biber/Patlıcan/Kabak Dolma",
+          "Köri Soslu Makarna",
+          "Haydari",
           "500 ml Su",
           "Çeyrek Ekmek"
         ],
