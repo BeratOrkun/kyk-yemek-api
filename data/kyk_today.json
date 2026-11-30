@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T00:59:40.433178+03:00",
+  "last_updated": "2026-11-30T15:50:44.162042+03:00",
   "date": "2026-11-30",
   "total_cities_with_menu": 81,
   "sources": [
@@ -901,10 +901,10 @@
       "date": "2026-11-30",
       "breakfast": {
         "items": [
-          "Menemen",
-          "Patates Kızartması",
-          "Milföy Börek",
-          "Beyaz Peynir"
+          "Haşlanmış Yumurta",
+          "Patates Salatası",
+          "Sade Poğaça",
+          "Kaşar Peynir"
         ],
         "calories": null,
         "source": "kykyurtmenu",
@@ -912,12 +912,13 @@
       },
       "dinner": {
         "items": [
-          "Kremalı Mantar Çorba",
-          "Çeşmi Nigar Çorba",
-          "Tavuk Kalamar",
-          "Karnabahar Kızartma",
-          "Yoğurtlu Makarna",
-          "Çiğ Köfte"
+          "Tutmaç Çorba",
+          "Tarhana Çorba",
+          "Kuru Köfte",
+          "Tavuklu Fırın Türlü",
+          "Bezelye Yemeği",
+          "Şehriyeli Pirinç Pilavı",
+          "Tulumba Tatlısı"
         ],
         "calories": null,
         "source": "kykyurtmenu",
@@ -930,10 +931,10 @@
       "date": "2026-11-30",
       "breakfast": {
         "items": [
-          "Menemen",
-          "Patates Kızartması",
-          "Milföy Börek",
-          "Beyaz Peynir"
+          "Haşlanmış Yumurta",
+          "Patates Salatası",
+          "Sade Poğaça",
+          "Kaşar Peynir"
         ],
         "calories": null,
         "source": "kykyurtmenu",
@@ -941,13 +942,12 @@
       },
       "dinner": {
         "items": [
-          "Yayla Çorbası",
-          "Şehriye Çorbası",
-          "Körili Soslu Tavuk",
-          "Çiftlik Kebabı",
-          "Ispanak Sufle",
-          "Makarna",
-          "Mercimek Köftesi"
+          "Ezogelin Çorbası",
+          "Domates Çorbası",
+          "Akçaabat Köfte",
+          "Karnabahar Pane + Yoğurt",
+          "Şehriyeli Pirinç Pilavı",
+          "Revani"
         ],
         "calories": null,
         "source": "kykyurtmenu",
@@ -960,10 +960,10 @@
       "date": "2026-11-30",
       "breakfast": {
         "items": [
-          "Menemen",
-          "Patates Kızartması",
-          "Sosisli Milföy Börek",
-          "Beyaz Peynir"
+          "Haşlanmış Yumurta",
+          "Patates Salatası",
+          "Sade Poğaça",
+          "Kaşar Peynir"
         ],
         "calories": null,
         "source": "kykyurtmenu",
@@ -971,13 +971,12 @@
       },
       "dinner": {
         "items": [
-          "Çeşminigar Çorba",
-          "Köz Biber Çorba",
-          "Tavuk Gökkuşağı",
-          "Terbiyeli Misket Köfte",
-          "Karnabahar Kızartma + Yoğurt",
-          "Soslu Makarna",
-          "Tulumba Tatlısı"
+          "Erişteli Yeşil Mercimek Çorba",
+          "Kremalı Sebze Çorba",
+          "Ekmek Arası Izgara Köfte",
+          "Taze Fasulye",
+          "Garnitürlü Pirinç Pilavı",
+          "Tarator"
         ],
         "calories": null,
         "source": "kykyurtmenu",
@@ -990,10 +989,10 @@
       "date": "2026-11-30",
       "breakfast": {
         "items": [
-          "Menemen",
-          "Patates Kızartması",
-          "Çikolatalı Milföy Börek",
-          "Beyaz Peynir"
+          "Haşlanmış Yumurta",
+          "Patates Salatası",
+          "Sade Poğaça",
+          "Kaşar Peynir"
         ],
         "calories": null,
         "source": "kykyurtmenu",
@@ -1001,12 +1000,12 @@
       },
       "dinner": {
         "items": [
-          "Mahluta Çorba",
-          "Brokoli Çorba",
-          "Mantarlı Piliç Kavurma",
-          "Biber Dolma + Yoğurt",
-          "Salçalı Makarna",
-          "Fellah Köfte"
+          "Mercimek Çorba",
+          "Toyga Çorba",
+          "Kadınbudu Köfte + Patates Püre",
+          "Sebze Mücver",
+          "Şehriye Pilavı",
+          "Haşhaşlı Revani"
         ],
         "calories": null,
         "source": "kykyurtmenu",
@@ -1019,10 +1018,10 @@
       "date": "2026-11-30",
       "breakfast": {
         "items": [
-          "Menemen",
-          "Patates Kızartması",
-          "Peynirli Milföy Börek",
-          "Beyaz Peynir"
+          "Haşlanmış Yumurta",
+          "Patates Salatası",
+          "Sade Poğaça",
+          "Kaşar Peynir"
         ],
         "calories": null,
         "source": "kykyurtmenu",
@@ -1030,13 +1029,13 @@
       },
       "dinner": {
         "items": [
-          "Ezogelin Çorbası",
-          "Anadolu Çorbası",
-          "Beşamel Soslu Tavuk",
-          "Karışık Dolma + Yoğurt",
-          "Kuskus",
-          "Rus Salatası",
-          "Havuç Tarator"
+          "Mercimek Çorbası",
+          "Tavuklu Bahar Çorbası",
+          "Akçaabat Köfte",
+          "Körili Karnabahar Yemeği",
+          "Pirinç Pilavı",
+          "Kalburabastı",
+          "Etimek Tatlısı"
         ],
         "calories": null,
         "source": "kykyurtmenu",
@@ -1049,10 +1048,10 @@
       "date": "2026-11-30",
       "breakfast": {
         "items": [
-          "Menemen",
-          "Patates Kızartması",
-          "Sosisli Milföy Börek",
-          "Beyaz Peynir"
+          "Haşlanmış Yumurta",
+          "Patates Salatası",
+          "Sade Poğaça",
+          "Kaşar Peynir"
         ],
         "calories": null,
         "source": "kykyurtmenu",
@@ -1060,13 +1059,13 @@
       },
       "dinner": {
         "items": [
-          "Mercimek Çorbası",
-          "Anadolu Çorbası",
-          "Püre Yatağında Sebzeli Tavuk Yemeği",
-          "Sebzeli Fırında Somon",
-          "Karışık Dolma",
-          "Arpa Şehriye Pilavı",
-          "Mevsim Salata"
+          "Ezogelin Çorbası",
+          "Düğün Çorbası",
+          "Beğendili Köfte",
+          "Tavuk Pirzola + Fırın Patates",
+          "Taze Fasulye",
+          "Şehriyeli Pirinç Pilavı",
+          "Haşhaşlı Revani"
         ],
         "calories": null,
         "source": "kykyurtmenu",
@@ -1079,10 +1078,10 @@
       "date": "2026-11-30",
       "breakfast": {
         "items": [
-          "Menemen",
-          "Patates Kızartması",
-          "Milföy Börek",
-          "Beyaz Peynir"
+          "Haşlanmış Yumurta",
+          "Patates Salatası",
+          "Sade Poğaça",
+          "Kaşar Peynir"
         ],
         "calories": null,
         "source": "kykyurtmenu",
@@ -1090,12 +1089,12 @@
       },
       "dinner": {
         "items": [
-          "Yayla Çorba",
-          "Erişteli Yeşil Mercimek Çorba",
-          "Tavuk Külbastı",
-          "Karışık Dolma + Yoğurt",
-          "Soslu Spagetti",
-          "Patlıcan Ezme"
+          "Mercimek Çorba",
+          "Mahluta Çorba",
+          "Muğla Köftesi + Fırında Sebze",
+          "Kuru Fasulye Yemeği",
+          "Şehriyeli Pirinç Pilavı",
+          "Tulumba Tatlısı"
         ],
         "calories": null,
         "source": "kykyurtmenu",
@@ -1108,10 +1107,10 @@
       "date": "2026-11-30",
       "breakfast": {
         "items": [
-          "Menemen",
-          "Patates Kızartması",
-          "Çikolatalı Milföy Börek",
-          "Beyaz Peynir"
+          "Haşlanmış Yumurta",
+          "Patates Salatası",
+          "Sade Poğaça",
+          "Kaşar Peynir"
         ],
         "calories": null,
         "source": "kykyurtmenu",
@@ -1119,12 +1118,13 @@
       },
       "dinner": {
         "items": [
-          "Şehriye Çorba",
-          "Mercimek Çorba",
-          "Köri Soslu Tavuk",
-          "Biber Dolma + Yoğurt",
-          "Spagetti",
-          "Rus Salatası"
+          "Çeşmi Nigar Çorba",
+          "Sebze Çorba",
+          "Izgara Köfte + Elma Dilim Patates",
+          "Başamel Soslu Tavuk",
+          "Bezelye Yemeği",
+          "Şehriyeli Pirinç Pilavı",
+          "Cevizli Baklava"
         ],
         "calories": null,
         "source": "kykyurtmenu",
