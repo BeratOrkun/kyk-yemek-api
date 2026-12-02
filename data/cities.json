@@ -7,27 +7,27 @@
   {
     "name": "Adıyaman",
     "slug": "adiyaman",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Afyonkarahisar",
     "slug": "afyonkarahisar",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Ağrı",
     "slug": "agri",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Aksaray",
     "slug": "aksaray",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Amasya",
     "slug": "amasya",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Ankara",
@@ -42,17 +42,17 @@
   {
     "name": "Ardahan",
     "slug": "ardahan",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Artvin",
     "slug": "artvin",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Aydın",
     "slug": "aydin",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Balıkesir",
@@ -62,42 +62,42 @@
   {
     "name": "Bartın",
     "slug": "bartin",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Batman",
     "slug": "batman",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Bayburt",
     "slug": "bayburt",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Bilecik",
     "slug": "bilecik",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Bingöl",
     "slug": "bingol",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Bitlis",
     "slug": "bitlis",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Bolu",
     "slug": "bolu",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Burdur",
     "slug": "burdur",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Bursa",
@@ -107,17 +107,17 @@
   {
     "name": "Çanakkale",
     "slug": "canakkale",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Çankırı",
     "slug": "cankiri",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Çorum",
     "slug": "corum",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Denizli",
@@ -127,72 +127,72 @@
   {
     "name": "Diyarbakır",
     "slug": "diyarbakir",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Düzce",
     "slug": "duzce",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Edirne",
     "slug": "edirne",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Elazığ",
     "slug": "elazig",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Erzincan",
     "slug": "erzincan",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Erzurum",
     "slug": "erzurum",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Eskişehir",
     "slug": "eskisehir",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Gaziantep",
     "slug": "gaziantep",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Giresun",
     "slug": "giresun",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Gümüşhane",
     "slug": "gumushane",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Hakkâri",
     "slug": "hakkari",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Hatay",
     "slug": "hatay",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Iğdır",
     "slug": "igdir",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Isparta",
     "slug": "isparta",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "İstanbul",
@@ -202,32 +202,32 @@
   {
     "name": "İzmir",
     "slug": "izmir",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Kahramanmaraş",
     "slug": "kahramanmaras",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Karabük",
     "slug": "karabuk",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Karaman",
     "slug": "karaman",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Kars",
     "slug": "kars",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Kastamonu",
     "slug": "kastamonu",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Kayseri",
@@ -237,22 +237,22 @@
   {
     "name": "Kırıkkale",
     "slug": "kirikkale",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Kırklareli",
     "slug": "kirklareli",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Kırşehir",
     "slug": "kirsehir",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Kilis",
     "slug": "kilis",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Kocaeli",
@@ -262,32 +262,32 @@
   {
     "name": "Konya",
     "slug": "konya",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Kütahya",
     "slug": "kutahya",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Malatya",
     "slug": "malatya",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Manisa",
     "slug": "manisa",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Mardin",
     "slug": "mardin",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Mersin",
     "slug": "mersin",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Muğla",
@@ -297,32 +297,32 @@
   {
     "name": "Muş",
     "slug": "mus",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Nevşehir",
     "slug": "nevsehir",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Niğde",
     "slug": "nigde",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Ordu",
     "slug": "ordu",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Osmaniye",
     "slug": "osmaniye",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Rize",
     "slug": "rize",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Sakarya",
@@ -337,71 +337,71 @@
   {
     "name": "Şanlıurfa",
     "slug": "sanliurfa",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Siirt",
     "slug": "siirt",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Sinop",
     "slug": "sinop",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Sivas",
     "slug": "sivas",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Şırnak",
     "slug": "sirnak",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Tekirdağ",
     "slug": "tekirdag",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Tokat",
     "slug": "tokat",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Trabzon",
     "slug": "trabzon",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Tunceli",
     "slug": "tunceli",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Uşak",
     "slug": "usak",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Van",
     "slug": "van",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Yalova",
     "slug": "yalova",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Yozgat",
     "slug": "yozgat",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Zonguldak",
     "slug": "zonguldak",
-    "has_today_menu": false
+    "has_today_menu": true
   }
 ]
