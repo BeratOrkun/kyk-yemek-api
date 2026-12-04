@@ -78,6 +78,43 @@
           "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Antalya?city=Antalya&mealType=true&hidePast=false&monthShift=0"
         }
       },
+      "bolu": {
+        "city": "Bolu",
+        "city_slug": "bolu",
+        "date": "2026-12-01",
+        "breakfast": {
+          "items": [
+            "Kaşarlı Omlet",
+            "Sosis Kızartması",
+            "Dere Otlu Poğaça",
+            "Beyaz Peynir",
+            "Siyah",
+            "Yeşil Zeytin",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 960,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=false&hidePast=false&monthShift=0"
+        },
+        "dinner": {
+          "items": [
+            "Mercimek Çorbası",
+            "Şehriye Çorbası",
+            "Tavuk Fajita",
+            "Biber Dolma +Yoğurt",
+            "Biber Dolma",
+            "+Yoğurt",
+            "Salçalı Makarna",
+            "Çoban Salata",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 1500,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=true&hidePast=false&monthShift=0"
+        }
+      },
       "canakkale": {
         "city": "Çanakkale",
         "city_slug": "canakkale",
@@ -190,6 +227,43 @@
           "calories": 1500,
           "source": "kykyemek",
           "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Antalya?city=Antalya&mealType=true&hidePast=false&monthShift=0"
+        }
+      },
+      "bolu": {
+        "city": "Bolu",
+        "city_slug": "bolu",
+        "date": "2026-12-02",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta",
+            "Patates Kavurması",
+            "Simit",
+            "Yöresel Peynir",
+            "Siyah",
+            "Yeşil Zeytin",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 675,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=false&hidePast=false&monthShift=0"
+        },
+        "dinner": {
+          "items": [
+            "Ezogelin Çorba",
+            "Düğün Çorba",
+            "Nohut Yemeği",
+            "Piliç Roti",
+            "Sebze Graten",
+            "Sade Bulgur Pilavı",
+            "Cevizli Kadayıf",
+            "Turşu",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 1500,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=true&hidePast=false&monthShift=0"
         }
       },
       "canakkale": {
@@ -307,6 +381,43 @@
           "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Antalya?city=Antalya&mealType=true&hidePast=false&monthShift=0"
         }
       },
+      "bolu": {
+        "city": "Bolu",
+        "city_slug": "bolu",
+        "date": "2026-12-03",
+        "breakfast": {
+          "items": [
+            "Sucuklu Omlet",
+            "Mevsim Sebzeleri Söğüş",
+            "Milföy Börek",
+            "Kaşar Peyniri",
+            "Siyah",
+            "Yeşil Zeytin",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 850,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=false&hidePast=false&monthShift=0"
+        },
+        "dinner": {
+          "items": [
+            "Domates Çorba",
+            "Tavuk Çorba",
+            "Karışık Musakka",
+            "Ispanak Kavurma +Yoğurt",
+            "Ispanak Kavurma",
+            "+Yoğurt",
+            "Şehriyeli Pirinç Pilavı",
+            "Karışık Salata",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 1500,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=true&hidePast=false&monthShift=0"
+        }
+      },
       "canakkale": {
         "city": "Çanakkale",
         "city_slug": "canakkale",
@@ -420,6 +531,41 @@
           "calories": 1500,
           "source": "kykyemek",
           "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Antalya?city=Antalya&mealType=true&hidePast=false&monthShift=0"
+        }
+      },
+      "bolu": {
+        "city": "Bolu",
+        "city_slug": "bolu",
+        "date": "2026-12-04",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta",
+            "Patates Kızartması",
+            "Karışık Pizza",
+            "Beyaz Peynir",
+            "Siyah",
+            "Yeşil Zeytin",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 864,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=false&hidePast=false&monthShift=0"
+        },
+        "dinner": {
+          "items": [
+            "Mercimek Çorbası",
+            "Yayla Çorbası",
+            "Tavuk Külbastı",
+            "Kabak Kalye",
+            "Soslu Makarna",
+            "Pembe Sultan",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 1500,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=true&hidePast=false&monthShift=0"
         }
       },
       "canakkale": {
@@ -1087,36 +1233,6 @@
       "bitlis": {
         "city": "Bitlis",
         "city_slug": "bitlis",
-        "date": "2026-12-04",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Domates Çorba / Tutmaç Çorba",
-            "Beşamel Soslu Tavuk / Kabak Mücver + Yoğurt",
-            "Cevizli Erişte",
-            "Acılı Ezme",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "bolu": {
-        "city": "Bolu",
-        "city_slug": "bolu",
         "date": "2026-12-04",
         "breakfast": {
           "items": [
@@ -2871,6 +2987,42 @@
           "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Antalya?city=Antalya&mealType=true&hidePast=false&monthShift=0"
         }
       },
+      "bolu": {
+        "city": "Bolu",
+        "city_slug": "bolu",
+        "date": "2026-12-05",
+        "breakfast": {
+          "items": [
+            "Peynirli Omlet",
+            "Karışık Kızartma",
+            "Pişi+Domates-Salatalık",
+            "Labne Peynir",
+            "Siyah",
+            "Yeşil Zeytin",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 850,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=false&hidePast=false&monthShift=0"
+        },
+        "dinner": {
+          "items": [
+            "Ezogelin Çorba",
+            "Anadolu Çorba",
+            "Etli Sultan Kebabı",
+            "Tavuk Sote",
+            "Bamya Yemeği",
+            "Şehriyeli Bulgur Pilavı",
+            "Cacık",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 1500,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=true&hidePast=false&monthShift=0"
+        }
+      },
       "canakkale": {
         "city": "Çanakkale",
         "city_slug": "canakkale",
@@ -2980,6 +3132,42 @@
           "calories": 1500,
           "source": "kykyemek",
           "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Antalya?city=Antalya&mealType=true&hidePast=false&monthShift=0"
+        }
+      },
+      "bolu": {
+        "city": "Bolu",
+        "city_slug": "bolu",
+        "date": "2026-12-06",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta",
+            "Soslu Sucuk",
+            "Peynirli",
+            "Ispanaklı Börek",
+            "Kaşar Peyniri",
+            "Siyah",
+            "Yeşil Zeytin",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 850,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=false&hidePast=false&monthShift=0"
+        },
+        "dinner": {
+          "items": [
+            "Tarhana Çorba",
+            "Toyga Çorba",
+            "Tavuk Haşlama",
+            "Taze Fasulye Yemeği",
+            "Sade Pirinç Pilavı",
+            "Yaş Pasta",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 1500,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=true&hidePast=false&monthShift=0"
         }
       },
       "canakkale": {
@@ -3094,6 +3282,43 @@
           "calories": 1500,
           "source": "kykyemek",
           "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Antalya?city=Antalya&mealType=true&hidePast=false&monthShift=0"
+        }
+      },
+      "bolu": {
+        "city": "Bolu",
+        "city_slug": "bolu",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Sade Omlet",
+            "Patates Salatası",
+            "Zeytinli",
+            "Peynirli Açma",
+            "Beyaz Peynir",
+            "Siyah",
+            "Yeşil Zeytin",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 931,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=false&hidePast=false&monthShift=0"
+        },
+        "dinner": {
+          "items": [
+            "Mercimek Çorbası",
+            "Düğün Çorba",
+            "Kuru Fasulye",
+            "Mevsim Türlü",
+            "Şehriyeli Pirinç Pilavı",
+            "Yoğurt",
+            "Revani",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 1500,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=true&hidePast=false&monthShift=0"
         }
       },
       "canakkale": {
@@ -3214,6 +3439,41 @@
           "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Antalya?city=Antalya&mealType=true&hidePast=false&monthShift=0"
         }
       },
+      "bolu": {
+        "city": "Bolu",
+        "city_slug": "bolu",
+        "date": "2026-12-08",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta",
+            "Mevsim Sebzeleri Söğüş",
+            "Pankek+Bal+Tereyağ",
+            "Yöresel Peynir",
+            "Siyah",
+            "Yeşil Zeytin",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 850,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=false&hidePast=false&monthShift=0"
+        },
+        "dinner": {
+          "items": [
+            "Ezogelin Çorba",
+            "Sebze Çorbası",
+            "Pepper Steak",
+            "Karnabahar Pane",
+            "Köri Soslu Makarna",
+            "Haydari",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 1500,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=true&hidePast=false&monthShift=0"
+        }
+      },
       "canakkale": {
         "city": "Çanakkale",
         "city_slug": "canakkale",
@@ -3327,6 +3587,43 @@
           "calories": 1500,
           "source": "kykyemek",
           "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Antalya?city=Antalya&mealType=true&hidePast=false&monthShift=0"
+        }
+      },
+      "bolu": {
+        "city": "Bolu",
+        "city_slug": "bolu",
+        "date": "2026-12-09",
+        "breakfast": {
+          "items": [
+            "Menemen",
+            "Patates Kızartması",
+            "Milföy Börek",
+            "Beyaz Peynir",
+            "Siyah",
+            "Yeşil Zeytin",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 850,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=false&hidePast=false&monthShift=0"
+        },
+        "dinner": {
+          "items": [
+            "Mantar Çorba",
+            "Şehriye Çorbası",
+            "Çökertme Kebabı (Kıymalı)",
+            "Mücver",
+            "Çökertme Kebabı",
+            "(Kıymalı)",
+            "Sebzeli Bulgur Pilavı",
+            "Meyve Soslu Cup",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 1500,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=true&hidePast=false&monthShift=0"
         }
       },
       "canakkale": {
@@ -3445,6 +3742,43 @@
           "calories": 1500,
           "source": "kykyemek",
           "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Antalya?city=Antalya&mealType=true&hidePast=false&monthShift=0"
+        }
+      },
+      "bolu": {
+        "city": "Bolu",
+        "city_slug": "bolu",
+        "date": "2026-12-10",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta",
+            "Salçalı Sosis",
+            "Sade Poğaça",
+            "Kaşar Peyniri",
+            "Siyah",
+            "Yeşil Zeytin",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 850,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=false&hidePast=false&monthShift=0"
+        },
+        "dinner": {
+          "items": [
+            "Mercimek Çorbası",
+            "Tarhana Çorba",
+            "Fırın Balık +Yeşil Salata",
+            "Bezelye Yemeği",
+            "Fırın Balık",
+            "+Yeşil Salata",
+            "Sade Pirinç Pilavı",
+            "Tahin Helvası",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 1500,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=true&hidePast=false&monthShift=0"
         }
       },
       "canakkale": {
@@ -3567,6 +3901,43 @@
           "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Antalya?city=Antalya&mealType=true&hidePast=false&monthShift=0"
         }
       },
+      "bolu": {
+        "city": "Bolu",
+        "city_slug": "bolu",
+        "date": "2026-12-11",
+        "breakfast": {
+          "items": [
+            "Kaşarlı Omlet",
+            "Haşlanmış Patates+Domates-Salatalık",
+            "Simit",
+            "Beyaz Peynir",
+            "Siyah",
+            "Yeşil Zeytin",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 850,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=false&hidePast=false&monthShift=0"
+        },
+        "dinner": {
+          "items": [
+            "Ezogelin Çorba",
+            "Brokoli Çorba",
+            "Hamburger",
+            "Tavuk Burger",
+            "Pırasa Yemeği",
+            "Fırın Patates",
+            "Ayran",
+            "Meyve Suyu",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 1500,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=true&hidePast=false&monthShift=0"
+        }
+      },
       "canakkale": {
         "city": "Çanakkale",
         "city_slug": "canakkale",
@@ -3680,6 +4051,42 @@
           "calories": 1500,
           "source": "kykyemek",
           "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Antalya?city=Antalya&mealType=true&hidePast=false&monthShift=0"
+        }
+      },
+      "bolu": {
+        "city": "Bolu",
+        "city_slug": "bolu",
+        "date": "2026-12-12",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta",
+            "Acuka",
+            "Peynirli",
+            "Ispanaklı Börek",
+            "Krem Peynir",
+            "Siyah",
+            "Yeşil Zeytin",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 850,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=false&hidePast=false&monthShift=0"
+        },
+        "dinner": {
+          "items": [
+            "Mercimek Çorbası",
+            "Havuç Çorba",
+            "Köri Soslu Tavuk",
+            "Sebze Kiş",
+            "Napoliten Soslu Makarna",
+            "Akdeniz Salata",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 1500,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=true&hidePast=false&monthShift=0"
         }
       },
       "canakkale": {
@@ -3800,6 +4207,42 @@
           "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Antalya?city=Antalya&mealType=true&hidePast=false&monthShift=0"
         }
       },
+      "bolu": {
+        "city": "Bolu",
+        "city_slug": "bolu",
+        "date": "2026-12-13",
+        "breakfast": {
+          "items": [
+            "Sucuklu Omlet",
+            "Patates Kroket",
+            "Mozaik Kek",
+            "Beyaz Peynir",
+            "Siyah",
+            "Yeşil Zeytin",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 629,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=false&hidePast=false&monthShift=0"
+        },
+        "dinner": {
+          "items": [
+            "Ezogelin Çorba",
+            "Anadolu Çorba",
+            "Çiftlik Kebabı",
+            "Tavuk Wrap",
+            "Barbunya Yemeği",
+            "Mısırlı Pirinç Pilavı",
+            "Tarator",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 1500,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=true&hidePast=false&monthShift=0"
+        }
+      },
       "canakkale": {
         "city": "Çanakkale",
         "city_slug": "canakkale",
@@ -3910,6 +4353,43 @@
           "calories": 1500,
           "source": "kykyemek",
           "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Antalya?city=Antalya&mealType=true&hidePast=false&monthShift=0"
+        }
+      },
+      "bolu": {
+        "city": "Bolu",
+        "city_slug": "bolu",
+        "date": "2026-12-14",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta",
+            "Mevsim Sebzeleri Söğüş",
+            "Sade Poğaça+Reçel",
+            "Kaşar Peyniri",
+            "Siyah",
+            "Yeşil Zeytin",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 850,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=false&hidePast=false&monthShift=0"
+        },
+        "dinner": {
+          "items": [
+            "Mercimek Çorbası",
+            "Yayla Çorbası",
+            "Tavuk Gökkuşağı",
+            "Biber Dolma +Yoğurt",
+            "Biber Dolma",
+            "+Yoğurt",
+            "Salçalı Makarna",
+            "Karışık Salata",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 1500,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=true&hidePast=false&monthShift=0"
         }
       },
       "canakkale": {
@@ -4028,6 +4508,42 @@
           "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Antalya?city=Antalya&mealType=true&hidePast=false&monthShift=0"
         }
       },
+      "bolu": {
+        "city": "Bolu",
+        "city_slug": "bolu",
+        "date": "2026-12-15",
+        "breakfast": {
+          "items": [
+            "Sade Omlet",
+            "Patates Kızartması",
+            "Milföy Börek",
+            "Beyaz Peynir",
+            "Siyah",
+            "Yeşil Zeytin",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 850,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=false&hidePast=false&monthShift=0"
+        },
+        "dinner": {
+          "items": [
+            "Ezogelin Çorba",
+            "Toyga Çorba",
+            "İzmir Köfte",
+            "Tavuk Sote",
+            "Karnabahar-Brokoli Graten",
+            "Şehriyeli Pirinç Pilavı",
+            "Acılı Ezme",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 1500,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=true&hidePast=false&monthShift=0"
+        }
+      },
       "canakkale": {
         "city": "Çanakkale",
         "city_slug": "canakkale",
@@ -4144,6 +4660,43 @@
           "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Antalya?city=Antalya&mealType=true&hidePast=false&monthShift=0"
         }
       },
+      "bolu": {
+        "city": "Bolu",
+        "city_slug": "bolu",
+        "date": "2026-12-16",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta",
+            "Sosis Kızartması",
+            "Simit",
+            "Yöresel Peynir",
+            "Siyah",
+            "Yeşil Zeytin",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 805,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=false&hidePast=false&monthShift=0"
+        },
+        "dinner": {
+          "items": [
+            "Mısır Çorba",
+            "Domates Çorba",
+            "Çıtır Tavuk",
+            "Ispanak Yemeği +Yoğurt",
+            "Ispanak Yemeği",
+            "+Yoğurt",
+            "Soslu Makarna",
+            "Cevizli Tahinli Kabak Tatlısı",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 1500,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=true&hidePast=false&monthShift=0"
+        }
+      },
       "canakkale": {
         "city": "Çanakkale",
         "city_slug": "canakkale",
@@ -4255,6 +4808,41 @@
           "calories": 1500,
           "source": "kykyemek",
           "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Antalya?city=Antalya&mealType=true&hidePast=false&monthShift=0"
+        }
+      },
+      "bolu": {
+        "city": "Bolu",
+        "city_slug": "bolu",
+        "date": "2026-12-17",
+        "breakfast": {
+          "items": [
+            "Peynirli Omlet",
+            "Patates Salatası",
+            "Karışık Pizza",
+            "Labne Peynir",
+            "Siyah",
+            "Yeşil Zeytin",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 857,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=false&hidePast=false&monthShift=0"
+        },
+        "dinner": {
+          "items": [
+            "Mercimek Çorbası",
+            "Köylü Çorba",
+            "Izgara Köfte",
+            "Taze Fasulye Yemeği",
+            "Nohutlu Pirinç Pilavı",
+            "Ayran",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 1500,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=true&hidePast=false&monthShift=0"
         }
       },
       "canakkale": {
@@ -4373,6 +4961,44 @@
           "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Antalya?city=Antalya&mealType=true&hidePast=false&monthShift=0"
         }
       },
+      "bolu": {
+        "city": "Bolu",
+        "city_slug": "bolu",
+        "date": "2026-12-18",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta",
+            "Karışık Kızartma",
+            "Dere Otlu Poğaça",
+            "Beyaz Peynir",
+            "Siyah",
+            "Yeşil Zeytin",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 850,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=false&hidePast=false&monthShift=0"
+        },
+        "dinner": {
+          "items": [
+            "Ezogelin Çorba",
+            "Düğün Çorba",
+            "Nohut Yemeği",
+            "Karnabahar Pane +Yoğurt",
+            "Karnabahar Pane",
+            "+Yoğurt",
+            "Sade Bulgur Pilavı",
+            "Cevizli Baklava",
+            "Turşu",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 1500,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=true&hidePast=false&monthShift=0"
+        }
+      },
       "canakkale": {
         "city": "Çanakkale",
         "city_slug": "canakkale",
@@ -4487,6 +5113,42 @@
           "calories": 1500,
           "source": "kykyemek",
           "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Antalya?city=Antalya&mealType=true&hidePast=false&monthShift=0"
+        }
+      },
+      "bolu": {
+        "city": "Bolu",
+        "city_slug": "bolu",
+        "date": "2026-12-19",
+        "breakfast": {
+          "items": [
+            "Sucuklu Omlet",
+            "Menemen(Yumurtasız)",
+            "Peynirli",
+            "Ispanaklı Börek",
+            "Kaşar Peyniri",
+            "Siyah",
+            "Yeşil Zeytin",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 850,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=false&hidePast=false&monthShift=0"
+        },
+        "dinner": {
+          "items": [
+            "Mantar Çorba",
+            "Tarhana Çorba",
+            "Tavuk Külbastı",
+            "Mücver",
+            "Erişte",
+            "Kuru Cacık",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 1500,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=true&hidePast=false&monthShift=0"
         }
       },
       "canakkale": {
@@ -4607,6 +5269,44 @@
           "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Antalya?city=Antalya&mealType=true&hidePast=false&monthShift=0"
         }
       },
+      "bolu": {
+        "city": "Bolu",
+        "city_slug": "bolu",
+        "date": "2026-12-20",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta",
+            "Patates Kavurması",
+            "Pişi+Domates-Salatalık",
+            "Beyaz Peynir",
+            "Siyah",
+            "Yeşil Zeytin",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 850,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=false&hidePast=false&monthShift=0"
+        },
+        "dinner": {
+          "items": [
+            "Mercimek Çorbası",
+            "Şehriye Çorbası",
+            "Elbasan Tava (Etli",
+            "Tavuklu)",
+            "Pırasa Kavurma",
+            "Elbasan Tava",
+            "(Etli",
+            "Şehriyeli Pirinç Pilavı",
+            "Ayran",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 1500,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=true&hidePast=false&monthShift=0"
+        }
+      },
       "canakkale": {
         "city": "Çanakkale",
         "city_slug": "canakkale",
@@ -4723,6 +5423,42 @@
           "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Antalya?city=Antalya&mealType=true&hidePast=false&monthShift=0"
         }
       },
+      "bolu": {
+        "city": "Bolu",
+        "city_slug": "bolu",
+        "date": "2026-12-21",
+        "breakfast": {
+          "items": [
+            "Kaşarlı Omlet",
+            "Salçalı Sosis",
+            "Zeytinli",
+            "Peynirli Açma",
+            "Kaşar Peyniri",
+            "Siyah",
+            "Yeşil Zeytin",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 1015,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=false&hidePast=false&monthShift=0"
+        },
+        "dinner": {
+          "items": [
+            "Ezogelin Çorba",
+            "Yayla Çorbası",
+            "Tavuk Şinitzel",
+            "Mevsim Türlü",
+            "Salçalı Makarna",
+            "Yaş Pasta",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 1500,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=true&hidePast=false&monthShift=0"
+        }
+      },
       "canakkale": {
         "city": "Çanakkale",
         "city_slug": "canakkale",
@@ -4836,6 +5572,42 @@
           "calories": 1500,
           "source": "kykyemek",
           "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Antalya?city=Antalya&mealType=true&hidePast=false&monthShift=0"
+        }
+      },
+      "bolu": {
+        "city": "Bolu",
+        "city_slug": "bolu",
+        "date": "2026-12-22",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta",
+            "Patates Kızartması",
+            "Sade Kek",
+            "Beyaz Peynir",
+            "Siyah",
+            "Yeşil Zeytin",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 850,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=false&hidePast=false&monthShift=0"
+        },
+        "dinner": {
+          "items": [
+            "Domates Çorba",
+            "Toyga Çorba",
+            "Tas Kebabı",
+            "Tavuk Kavurma",
+            "Ispanak-Patates Graten",
+            "Şehriyeli Bulgur Pilavı",
+            "Pembe Sultan",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 1500,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=true&hidePast=false&monthShift=0"
         }
       },
       "canakkale": {
@@ -4956,6 +5728,44 @@
           "calories": 1500,
           "source": "kykyemek",
           "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Antalya?city=Antalya&mealType=true&hidePast=false&monthShift=0"
+        }
+      },
+      "bolu": {
+        "city": "Bolu",
+        "city_slug": "bolu",
+        "date": "2026-12-23",
+        "breakfast": {
+          "items": [
+            "Menemen",
+            "Acuka",
+            "Simit",
+            "Krem Peynir",
+            "Siyah",
+            "Yeşil Zeytin",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 850,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=false&hidePast=false&monthShift=0"
+        },
+        "dinner": {
+          "items": [
+            "Mercimek Çorbası",
+            "Şehriye Çorbası",
+            "Fırın Balık +Sebze Garnitür",
+            "Barbunya Yemeği",
+            "Fırın Balık",
+            "+Sebze Garnitür",
+            "Şehriyeli Pirinç Pilavı",
+            "Karışık Salata",
+            "Tahin Helvası",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 1500,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=true&hidePast=false&monthShift=0"
         }
       },
       "canakkale": {
@@ -5080,6 +5890,42 @@
           "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Antalya?city=Antalya&mealType=true&hidePast=false&monthShift=0"
         }
       },
+      "bolu": {
+        "city": "Bolu",
+        "city_slug": "bolu",
+        "date": "2026-12-24",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta+Domates-Salatalık",
+            "Patates Kroket",
+            "Peynirli",
+            "Ispanaklı Börek",
+            "Kaşar Peyniri",
+            "Siyah",
+            "Yeşil Zeytin",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 850,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=false&hidePast=false&monthShift=0"
+        },
+        "dinner": {
+          "items": [
+            "Ezogelin Çorba",
+            "Brokoli Çorba",
+            "Rosto Köfte",
+            "Mantar Sote",
+            "Sebzeli Bulgur Pilavı",
+            "Acılı Ezme",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 1500,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=true&hidePast=false&monthShift=0"
+        }
+      },
       "canakkale": {
         "city": "Çanakkale",
         "city_slug": "canakkale",
@@ -5194,6 +6040,42 @@
           "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Antalya?city=Antalya&mealType=true&hidePast=false&monthShift=0"
         }
       },
+      "bolu": {
+        "city": "Bolu",
+        "city_slug": "bolu",
+        "date": "2026-12-25",
+        "breakfast": {
+          "items": [
+            "Sade Omlet",
+            "Tepsi Kumpir",
+            "Pankek+Sürülebilir Çikolata",
+            "Yöresel Peynir",
+            "Siyah",
+            "Yeşil Zeytin",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 850,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=false&hidePast=false&monthShift=0"
+        },
+        "dinner": {
+          "items": [
+            "Köylü Çorba",
+            "Tavuk Çorba",
+            "Kuru Fasulye",
+            "Sebze Kiş",
+            "Sade Pirinç Pilavı",
+            "Yoğurt",
+            "Şekerpare",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 1500,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=true&hidePast=false&monthShift=0"
+        }
+      },
       "canakkale": {
         "city": "Çanakkale",
         "city_slug": "canakkale",
@@ -5306,6 +6188,41 @@
           "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Antalya?city=Antalya&mealType=true&hidePast=false&monthShift=0"
         }
       },
+      "bolu": {
+        "city": "Bolu",
+        "city_slug": "bolu",
+        "date": "2026-12-26",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta",
+            "Mevsim Sebzeleri Söğüş",
+            "Sade Poğaça+Bal+Tereyağ",
+            "Beyaz Peynir",
+            "Siyah",
+            "Yeşil Zeytin",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 850,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=false&hidePast=false&monthShift=0"
+        },
+        "dinner": {
+          "items": [
+            "Mercimek Çorbası",
+            "Tarhana Çorba",
+            "Tavuk Tantuni",
+            "Bezelye Yemeği",
+            "Fırın Makarna",
+            "Kısır",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 1500,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=true&hidePast=false&monthShift=0"
+        }
+      },
       "canakkale": {
         "city": "Çanakkale",
         "city_slug": "canakkale",
@@ -5416,6 +6333,42 @@
           "calories": 1500,
           "source": "kykyemek",
           "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Antalya?city=Antalya&mealType=true&hidePast=false&monthShift=0"
+        }
+      },
+      "bolu": {
+        "city": "Bolu",
+        "city_slug": "bolu",
+        "date": "2026-12-27",
+        "breakfast": {
+          "items": [
+            "Peynirli Omlet",
+            "Patates Salatası",
+            "Milföy Börek",
+            "Kaşar Peyniri",
+            "Siyah",
+            "Yeşil Zeytin",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 850,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=false&hidePast=false&monthShift=0"
+        },
+        "dinner": {
+          "items": [
+            "Ezogelin Çorba",
+            "Anadolu Çorba",
+            "Orman Kebabı",
+            "Hardal Soslu Tavuk",
+            "Patlıcan Çullama",
+            "Nohutlu Pirinç Pilavı",
+            "Yeşil Salata",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 1500,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=true&hidePast=false&monthShift=0"
         }
       },
       "canakkale": {
@@ -5537,6 +6490,43 @@
           "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Antalya?city=Antalya&mealType=true&hidePast=false&monthShift=0"
         }
       },
+      "bolu": {
+        "city": "Bolu",
+        "city_slug": "bolu",
+        "date": "2026-12-28",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta",
+            "Sosis Kızartması",
+            "Dere Otlu Poğaça",
+            "Yöresel Peynir",
+            "Siyah",
+            "Yeşil Zeytin",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 822,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=false&hidePast=false&monthShift=0"
+        },
+        "dinner": {
+          "items": [
+            "Mercimek Çorbası",
+            "Arabaşı Çorba",
+            "Hamburger",
+            "Tavuk Burger",
+            "Mücver",
+            "Fırın Patates",
+            "Ayran",
+            "Meyve Suyu",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 1500,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=true&hidePast=false&monthShift=0"
+        }
+      },
       "canakkale": {
         "city": "Çanakkale",
         "city_slug": "canakkale",
@@ -5653,6 +6643,42 @@
           "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Antalya?city=Antalya&mealType=true&hidePast=false&monthShift=0"
         }
       },
+      "bolu": {
+        "city": "Bolu",
+        "city_slug": "bolu",
+        "date": "2026-12-29",
+        "breakfast": {
+          "items": [
+            "Sucuklu Omlet",
+            "Patates Kavurması",
+            "Pişi+Reçel",
+            "Beyaz Peynir",
+            "Siyah",
+            "Yeşil Zeytin",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 850,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=false&hidePast=false&monthShift=0"
+        },
+        "dinner": {
+          "items": [
+            "Ezogelin Çorba",
+            "Düğün Çorba",
+            "Nohut Yemeği",
+            "Karnabahar-Brokoli Graten",
+            "Sade Bulgur Pilavı",
+            "Cevizli Kadayıf",
+            "Turşu",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 1500,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=true&hidePast=false&monthShift=0"
+        }
+      },
       "canakkale": {
         "city": "Çanakkale",
         "city_slug": "canakkale",
@@ -5764,6 +6790,41 @@
           "calories": 1500,
           "source": "kykyemek",
           "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Antalya?city=Antalya&mealType=true&hidePast=false&monthShift=0"
+        }
+      },
+      "bolu": {
+        "city": "Bolu",
+        "city_slug": "bolu",
+        "date": "2026-12-30",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta",
+            "Söğüş Sebze",
+            "Karışık Pizza",
+            "Labne Peynir",
+            "Siyah",
+            "Yeşil Zeytin",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 850,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=false&hidePast=false&monthShift=0"
+        },
+        "dinner": {
+          "items": [
+            "Tarhana Çorba",
+            "Dört Kaşık Çorba",
+            "Tavuk Fajita",
+            "Taze Fasulye Yemeği",
+            "Yoğurtlu Makarna",
+            "Kaşık Salata",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 1500,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=true&hidePast=false&monthShift=0"
         }
       },
       "canakkale": {
@@ -5888,6 +6949,45 @@
           "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Antalya?city=Antalya&mealType=true&hidePast=false&monthShift=0"
         }
       },
+      "bolu": {
+        "city": "Bolu",
+        "city_slug": "bolu",
+        "date": "2026-12-31",
+        "breakfast": {
+          "items": [
+            "Kaşarlı Omlet",
+            "Patates Kızartması",
+            "Peynirli",
+            "Ispanaklı Börek",
+            "Beyaz Peynir",
+            "Siyah",
+            "Yeşil Zeytin",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 1068,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=false&hidePast=false&monthShift=0"
+        },
+        "dinner": {
+          "items": [
+            "Mercimek Çorbası",
+            "Sebze Çorbası",
+            "Kavurma (Et",
+            "Tavuk)",
+            "Şakşuka",
+            "Kavurma",
+            "(Et",
+            "Şehriyeli Pirinç Pilavı",
+            "Keşkül",
+            "500 ml Su",
+            "Çeyrek Ekmek"
+          ],
+          "calories": 1500,
+          "source": "kykyemek",
+          "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Bolu?city=Bolu&mealType=true&hidePast=false&monthShift=0"
+        }
+      },
       "canakkale": {
         "city": "Çanakkale",
         "city_slug": "canakkale",
@@ -5928,5 +7028,5 @@
       }
     }
   },
-  "last_updated": "2026-12-04T11:43:02.400034+03:00"
+  "last_updated": "2026-12-04T20:40:03.586407+03:00"
 }
