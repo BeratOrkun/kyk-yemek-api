@@ -902,2319 +902,6 @@
           "source": "kykyemek",
           "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Çanakkale?city=%C3%87anakkale&mealType=true&hidePast=false&monthShift=0"
         }
-      },
-      "bursa": {
-        "city": "Bursa",
-        "city_slug": "bursa",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta",
-            "Sucuk Kızartma",
-            "Peynirli",
-            "Ispanaklı Börek",
-            "Kaşar Peynir"
-          ],
-          "calories": null,
-          "source": "kykyurtmenu",
-          "source_url": "https://www.kykyurtmenu.com/bursa/kahvalti"
-        },
-        "dinner": {
-          "items": [
-            "Mahluta Çorba",
-            "Yüksük Çorba",
-            "Tavuk Fajita + Parmak Patates",
-            "Bezelye Yemeği",
-            "Meyane Pilavı",
-            "Bisküvili Pasta"
-          ],
-          "calories": null,
-          "source": "kykyurtmenu",
-          "source_url": "https://www.kykyurtmenu.com/bursa/aksam"
-        }
-      },
-      "samsun": {
-        "city": "Samsun",
-        "city_slug": "samsun",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta",
-            "Cızlama",
-            "Peynirli",
-            "Ispanaklı Börek",
-            "Kaşar Peynir"
-          ],
-          "calories": null,
-          "source": "kykyurtmenu",
-          "source_url": "https://www.kykyurtmenu.com/samsun/kahvalti"
-        },
-        "dinner": {
-          "items": [
-            "Domates Çorba",
-            "Mısır Çorba",
-            "Sebzeli Tavuk But Şiş",
-            "Bezelye",
-            "Bulgur Pilavı",
-            "Bisküvili Pasta"
-          ],
-          "calories": null,
-          "source": "kykyurtmenu",
-          "source_url": "https://www.kykyurtmenu.com/samsun/aksam"
-        }
-      },
-      "kayseri": {
-        "city": "Kayseri",
-        "city_slug": "kayseri",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta",
-            "Patates Kızartması",
-            "Peynirli",
-            "Ispanaklı Börek",
-            "Kaşar Peynir"
-          ],
-          "calories": null,
-          "source": "kykyurtmenu",
-          "source_url": "https://www.kykyurtmenu.com/kayseri/kahvalti"
-        },
-        "dinner": {
-          "items": [
-            "Antep Çorba",
-            "Brokoli Çorba",
-            "Ekmek Arası Tavuk Tantuni",
-            "Sebze Graten",
-            "Salçalı Bulgur Pilavı",
-            "Ayran",
-            "Meyve Suyu"
-          ],
-          "calories": null,
-          "source": "kykyurtmenu",
-          "source_url": "https://www.kykyurtmenu.com/kayseri/aksam"
-        }
-      },
-      "adana": {
-        "city": "Adana",
-        "city_slug": "adana",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta",
-            "Yumurtasız Menemen",
-            "Peynirli",
-            "Ispanaklı Börek",
-            "Kaşar Peynir"
-          ],
-          "calories": null,
-          "source": "kykyurtmenu",
-          "source_url": "https://www.kykyurtmenu.com/adana/kahvalti"
-        },
-        "dinner": {
-          "items": [
-            "Mercimek Çorba",
-            "Dövme Çorba",
-            "Piliç Şinitzel",
-            "Soslu Karışık Kızartma",
-            "Bulgur Pilavı",
-            "Elma"
-          ],
-          "calories": null,
-          "source": "kykyurtmenu",
-          "source_url": "https://www.kykyurtmenu.com/adana/aksam"
-        }
-      },
-      "kocaeli": {
-        "city": "Kocaeli",
-        "city_slug": "kocaeli",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta",
-            "Kuymak",
-            "Salçalı Sosis",
-            "Peynirli",
-            "Ispanaklı Börek",
-            "Kaşar Peynir"
-          ],
-          "calories": null,
-          "source": "kykyurtmenu",
-          "source_url": "https://www.kykyurtmenu.com/kocaeli/kahvalti"
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorbası",
-            "Toyga Çorbası",
-            "Tavuklu Kağıt Kebabı",
-            "Izgara Köfte",
-            "Karnabahar Mantısı",
-            "Arpa Şehriye Pilavı",
-            "Çikolatalı Kremalı Pasta"
-          ],
-          "calories": null,
-          "source": "kykyurtmenu",
-          "source_url": "https://www.kykyurtmenu.com/kocaeli/aksam"
-        }
-      },
-      "denizli": {
-        "city": "Denizli",
-        "city_slug": "denizli",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta",
-            "Soslu Sucuk",
-            "Patatesli Ispanaklı Börek",
-            "Kaşar Peynir"
-          ],
-          "calories": null,
-          "source": "kykyurtmenu",
-          "source_url": "https://www.kykyurtmenu.com/denizli/kahvalti"
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba",
-            "Toyga Çorba",
-            "Izgara Tavuk",
-            "Izgara Köfte",
-            "Ispanak Borani",
-            "Yeşil Mercimekli Bulgur Pilavı",
-            "Islak Kek"
-          ],
-          "calories": null,
-          "source": "kykyurtmenu",
-          "source_url": "https://www.kykyurtmenu.com/denizli/aksam"
-        }
-      },
-      "mugla": {
-        "city": "Muğla",
-        "city_slug": "mugla",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta",
-            "Yumurtasız Kaşarlı",
-            "Ispanaklı Börek",
-            "Kaşar Peynir"
-          ],
-          "calories": null,
-          "source": "kykyurtmenu",
-          "source_url": "https://www.kykyurtmenu.com/mugla/kahvalti"
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba",
-            "Kremalı Şehriye Çorba",
-            "Piliç Roti + Küp Patates",
-            "Et Güveç",
-            "Mücver + Yoğurt",
-            "Nohutlu Bulgur Pilavı",
-            "Mozaik Pasta"
-          ],
-          "calories": null,
-          "source": "kykyurtmenu",
-          "source_url": "https://www.kykyurtmenu.com/mugla/aksam"
-        }
-      },
-      "balikesir": {
-        "city": "Balıkesir",
-        "city_slug": "balikesir",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta",
-            "Domates Soslu Biber Kızartma",
-            "Peynirli",
-            "Ispanaklı Börek",
-            "Kaşar Peynir"
-          ],
-          "calories": null,
-          "source": "kykyurtmenu",
-          "source_url": "https://www.kykyurtmenu.com/balikesir/kahvalti"
-        },
-        "dinner": {
-          "items": [
-            "Yüksük Çorba",
-            "Sebze Çorba",
-            "Piliç Kavurma",
-            "Taze Fasulye",
-            "Sebzeli Bulgur Pilavı",
-            "Bisküvili Pasta"
-          ],
-          "calories": null,
-          "source": "kykyurtmenu",
-          "source_url": "https://www.kykyurtmenu.com/balikesir/aksam"
-        }
-      },
-      "adiyaman": {
-        "city": "Adıyaman",
-        "city_slug": "adiyaman",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "afyonkarahisar": {
-        "city": "Afyonkarahisar",
-        "city_slug": "afyonkarahisar",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "agri": {
-        "city": "Ağrı",
-        "city_slug": "agri",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "aksaray": {
-        "city": "Aksaray",
-        "city_slug": "aksaray",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "amasya": {
-        "city": "Amasya",
-        "city_slug": "amasya",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "ardahan": {
-        "city": "Ardahan",
-        "city_slug": "ardahan",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "artvin": {
-        "city": "Artvin",
-        "city_slug": "artvin",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "aydin": {
-        "city": "Aydın",
-        "city_slug": "aydin",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "bartin": {
-        "city": "Bartın",
-        "city_slug": "bartin",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "batman": {
-        "city": "Batman",
-        "city_slug": "batman",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "bayburt": {
-        "city": "Bayburt",
-        "city_slug": "bayburt",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "bilecik": {
-        "city": "Bilecik",
-        "city_slug": "bilecik",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "bingol": {
-        "city": "Bingöl",
-        "city_slug": "bingol",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "bitlis": {
-        "city": "Bitlis",
-        "city_slug": "bitlis",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "burdur": {
-        "city": "Burdur",
-        "city_slug": "burdur",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "cankiri": {
-        "city": "Çankırı",
-        "city_slug": "cankiri",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "corum": {
-        "city": "Çorum",
-        "city_slug": "corum",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "diyarbakir": {
-        "city": "Diyarbakır",
-        "city_slug": "diyarbakir",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "duzce": {
-        "city": "Düzce",
-        "city_slug": "duzce",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "edirne": {
-        "city": "Edirne",
-        "city_slug": "edirne",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "elazig": {
-        "city": "Elazığ",
-        "city_slug": "elazig",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "erzincan": {
-        "city": "Erzincan",
-        "city_slug": "erzincan",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "erzurum": {
-        "city": "Erzurum",
-        "city_slug": "erzurum",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "eskisehir": {
-        "city": "Eskişehir",
-        "city_slug": "eskisehir",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "gaziantep": {
-        "city": "Gaziantep",
-        "city_slug": "gaziantep",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "giresun": {
-        "city": "Giresun",
-        "city_slug": "giresun",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "gumushane": {
-        "city": "Gümüşhane",
-        "city_slug": "gumushane",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "hakkari": {
-        "city": "Hakkâri",
-        "city_slug": "hakkari",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "hatay": {
-        "city": "Hatay",
-        "city_slug": "hatay",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "igdir": {
-        "city": "Iğdır",
-        "city_slug": "igdir",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "isparta": {
-        "city": "Isparta",
-        "city_slug": "isparta",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "istanbul": {
-        "city": "İstanbul",
-        "city_slug": "istanbul",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "izmir": {
-        "city": "İzmir",
-        "city_slug": "izmir",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "kahramanmaras": {
-        "city": "Kahramanmaraş",
-        "city_slug": "kahramanmaras",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "karabuk": {
-        "city": "Karabük",
-        "city_slug": "karabuk",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "karaman": {
-        "city": "Karaman",
-        "city_slug": "karaman",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "kars": {
-        "city": "Kars",
-        "city_slug": "kars",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "kastamonu": {
-        "city": "Kastamonu",
-        "city_slug": "kastamonu",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "kirikkale": {
-        "city": "Kırıkkale",
-        "city_slug": "kirikkale",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "kirklareli": {
-        "city": "Kırklareli",
-        "city_slug": "kirklareli",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "kirsehir": {
-        "city": "Kırşehir",
-        "city_slug": "kirsehir",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "kilis": {
-        "city": "Kilis",
-        "city_slug": "kilis",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "konya": {
-        "city": "Konya",
-        "city_slug": "konya",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "kutahya": {
-        "city": "Kütahya",
-        "city_slug": "kutahya",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "malatya": {
-        "city": "Malatya",
-        "city_slug": "malatya",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "manisa": {
-        "city": "Manisa",
-        "city_slug": "manisa",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "mardin": {
-        "city": "Mardin",
-        "city_slug": "mardin",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "mersin": {
-        "city": "Mersin",
-        "city_slug": "mersin",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "mus": {
-        "city": "Muş",
-        "city_slug": "mus",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "nevsehir": {
-        "city": "Nevşehir",
-        "city_slug": "nevsehir",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "nigde": {
-        "city": "Niğde",
-        "city_slug": "nigde",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "ordu": {
-        "city": "Ordu",
-        "city_slug": "ordu",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "osmaniye": {
-        "city": "Osmaniye",
-        "city_slug": "osmaniye",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "rize": {
-        "city": "Rize",
-        "city_slug": "rize",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "sakarya": {
-        "city": "Sakarya",
-        "city_slug": "sakarya",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "sanliurfa": {
-        "city": "Şanlıurfa",
-        "city_slug": "sanliurfa",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "siirt": {
-        "city": "Siirt",
-        "city_slug": "siirt",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "sinop": {
-        "city": "Sinop",
-        "city_slug": "sinop",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "sivas": {
-        "city": "Sivas",
-        "city_slug": "sivas",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "sirnak": {
-        "city": "Şırnak",
-        "city_slug": "sirnak",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "tekirdag": {
-        "city": "Tekirdağ",
-        "city_slug": "tekirdag",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "tokat": {
-        "city": "Tokat",
-        "city_slug": "tokat",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "trabzon": {
-        "city": "Trabzon",
-        "city_slug": "trabzon",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "tunceli": {
-        "city": "Tunceli",
-        "city_slug": "tunceli",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "usak": {
-        "city": "Uşak",
-        "city_slug": "usak",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "van": {
-        "city": "Van",
-        "city_slug": "van",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "yalova": {
-        "city": "Yalova",
-        "city_slug": "yalova",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "yozgat": {
-        "city": "Yozgat",
-        "city_slug": "yozgat",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
-      },
-      "zonguldak": {
-        "city": "Zonguldak",
-        "city_slug": "zonguldak",
-        "date": "2026-12-06",
-        "breakfast": {
-          "items": [
-            "Haşlanmış Yumurta / Omlet",
-            "Beyaz Peynir / Kaşar Peynir",
-            "Siyah ve Yeşil Zeytin",
-            "Taze Ekmek & Simit",
-            "Sıcak Çay / Süt"
-          ],
-          "calories": 750,
-          "source": "standart_kyk",
-          "source_url": null
-        },
-        "dinner": {
-          "items": [
-            "Ezogelin Çorba / Brokoli Çorba",
-            "Tavuk Şiş + Lavaş + Soğan Salata / Fırında Kaşarlı Patates",
-            "Şehriyeli Bulgur Pilavı",
-            "Bisküvili Pasta",
-            "Çeyrek Ekmek",
-            "500 ml Su"
-          ],
-          "calories": 920,
-          "source": "syrblo_yedek",
-          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
-        }
       }
     },
     "2026-12-07": {
@@ -3366,6 +1053,2388 @@
           "calories": 1500,
           "source": "kykyemek",
           "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Çanakkale?city=%C3%87anakkale&mealType=true&hidePast=false&monthShift=0"
+        }
+      },
+      "bursa": {
+        "city": "Bursa",
+        "city_slug": "bursa",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta",
+            "Sucuk Kızartma",
+            "Peynirli",
+            "Ispanaklı Börek",
+            "Kaşar Peynir"
+          ],
+          "calories": null,
+          "source": "kykyurtmenu",
+          "source_url": "https://www.kykyurtmenu.com/bursa/kahvalti"
+        },
+        "dinner": {
+          "items": [
+            "Mahluta Çorba",
+            "Yüksük Çorba",
+            "Tavuk Fajita + Parmak Patates",
+            "Bezelye Yemeği",
+            "Meyane Pilavı",
+            "Bisküvili Pasta"
+          ],
+          "calories": null,
+          "source": "kykyurtmenu",
+          "source_url": "https://www.kykyurtmenu.com/bursa/aksam"
+        }
+      },
+      "samsun": {
+        "city": "Samsun",
+        "city_slug": "samsun",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta",
+            "Cızlama",
+            "Peynirli",
+            "Ispanaklı Börek",
+            "Kaşar Peynir"
+          ],
+          "calories": null,
+          "source": "kykyurtmenu",
+          "source_url": "https://www.kykyurtmenu.com/samsun/kahvalti"
+        },
+        "dinner": {
+          "items": [
+            "Domates Çorba",
+            "Mısır Çorba",
+            "Sebzeli Tavuk But Şiş",
+            "Bezelye",
+            "Bulgur Pilavı",
+            "Bisküvili Pasta"
+          ],
+          "calories": null,
+          "source": "kykyurtmenu",
+          "source_url": "https://www.kykyurtmenu.com/samsun/aksam"
+        }
+      },
+      "kayseri": {
+        "city": "Kayseri",
+        "city_slug": "kayseri",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta",
+            "Patates Kızartması",
+            "Peynirli",
+            "Ispanaklı Börek",
+            "Kaşar Peynir"
+          ],
+          "calories": null,
+          "source": "kykyurtmenu",
+          "source_url": "https://www.kykyurtmenu.com/kayseri/kahvalti"
+        },
+        "dinner": {
+          "items": [
+            "Antep Çorba",
+            "Brokoli Çorba",
+            "Ekmek Arası Tavuk Tantuni",
+            "Sebze Graten",
+            "Salçalı Bulgur Pilavı",
+            "Ayran",
+            "Meyve Suyu"
+          ],
+          "calories": null,
+          "source": "kykyurtmenu",
+          "source_url": "https://www.kykyurtmenu.com/kayseri/aksam"
+        }
+      },
+      "adana": {
+        "city": "Adana",
+        "city_slug": "adana",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta",
+            "Yumurtasız Menemen",
+            "Peynirli",
+            "Ispanaklı Börek",
+            "Kaşar Peynir"
+          ],
+          "calories": null,
+          "source": "kykyurtmenu",
+          "source_url": "https://www.kykyurtmenu.com/adana/kahvalti"
+        },
+        "dinner": {
+          "items": [
+            "Mercimek Çorba",
+            "Dövme Çorba",
+            "Piliç Şinitzel",
+            "Soslu Karışık Kızartma",
+            "Bulgur Pilavı",
+            "Elma"
+          ],
+          "calories": null,
+          "source": "kykyurtmenu",
+          "source_url": "https://www.kykyurtmenu.com/adana/aksam"
+        }
+      },
+      "kocaeli": {
+        "city": "Kocaeli",
+        "city_slug": "kocaeli",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta",
+            "Kuymak",
+            "Salçalı Sosis",
+            "Peynirli",
+            "Ispanaklı Börek",
+            "Kaşar Peynir"
+          ],
+          "calories": null,
+          "source": "kykyurtmenu",
+          "source_url": "https://www.kykyurtmenu.com/kocaeli/kahvalti"
+        },
+        "dinner": {
+          "items": [
+            "Ezogelin Çorbası",
+            "Toyga Çorbası",
+            "Tavuklu Kağıt Kebabı",
+            "Izgara Köfte",
+            "Karnabahar Mantısı",
+            "Arpa Şehriye Pilavı",
+            "Çikolatalı Kremalı Pasta"
+          ],
+          "calories": null,
+          "source": "kykyurtmenu",
+          "source_url": "https://www.kykyurtmenu.com/kocaeli/aksam"
+        }
+      },
+      "denizli": {
+        "city": "Denizli",
+        "city_slug": "denizli",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta",
+            "Soslu Sucuk",
+            "Patatesli Ispanaklı Börek",
+            "Kaşar Peynir"
+          ],
+          "calories": null,
+          "source": "kykyurtmenu",
+          "source_url": "https://www.kykyurtmenu.com/denizli/kahvalti"
+        },
+        "dinner": {
+          "items": [
+            "Ezogelin Çorba",
+            "Toyga Çorba",
+            "Izgara Tavuk",
+            "Izgara Köfte",
+            "Ispanak Borani",
+            "Yeşil Mercimekli Bulgur Pilavı",
+            "Islak Kek"
+          ],
+          "calories": null,
+          "source": "kykyurtmenu",
+          "source_url": "https://www.kykyurtmenu.com/denizli/aksam"
+        }
+      },
+      "mugla": {
+        "city": "Muğla",
+        "city_slug": "mugla",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta",
+            "Yumurtasız Kaşarlı",
+            "Ispanaklı Börek",
+            "Kaşar Peynir"
+          ],
+          "calories": null,
+          "source": "kykyurtmenu",
+          "source_url": "https://www.kykyurtmenu.com/mugla/kahvalti"
+        },
+        "dinner": {
+          "items": [
+            "Ezogelin Çorba",
+            "Kremalı Şehriye Çorba",
+            "Piliç Roti + Küp Patates",
+            "Et Güveç",
+            "Mücver + Yoğurt",
+            "Nohutlu Bulgur Pilavı",
+            "Mozaik Pasta"
+          ],
+          "calories": null,
+          "source": "kykyurtmenu",
+          "source_url": "https://www.kykyurtmenu.com/mugla/aksam"
+        }
+      },
+      "balikesir": {
+        "city": "Balıkesir",
+        "city_slug": "balikesir",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta",
+            "Domates Soslu Biber Kızartma",
+            "Peynirli",
+            "Ispanaklı Börek",
+            "Kaşar Peynir"
+          ],
+          "calories": null,
+          "source": "kykyurtmenu",
+          "source_url": "https://www.kykyurtmenu.com/balikesir/kahvalti"
+        },
+        "dinner": {
+          "items": [
+            "Yüksük Çorba",
+            "Sebze Çorba",
+            "Piliç Kavurma",
+            "Taze Fasulye",
+            "Sebzeli Bulgur Pilavı",
+            "Bisküvili Pasta"
+          ],
+          "calories": null,
+          "source": "kykyurtmenu",
+          "source_url": "https://www.kykyurtmenu.com/balikesir/aksam"
+        }
+      },
+      "adiyaman": {
+        "city": "Adıyaman",
+        "city_slug": "adiyaman",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "afyonkarahisar": {
+        "city": "Afyonkarahisar",
+        "city_slug": "afyonkarahisar",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "agri": {
+        "city": "Ağrı",
+        "city_slug": "agri",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "aksaray": {
+        "city": "Aksaray",
+        "city_slug": "aksaray",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "amasya": {
+        "city": "Amasya",
+        "city_slug": "amasya",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "ardahan": {
+        "city": "Ardahan",
+        "city_slug": "ardahan",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "artvin": {
+        "city": "Artvin",
+        "city_slug": "artvin",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "aydin": {
+        "city": "Aydın",
+        "city_slug": "aydin",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "bartin": {
+        "city": "Bartın",
+        "city_slug": "bartin",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "batman": {
+        "city": "Batman",
+        "city_slug": "batman",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "bayburt": {
+        "city": "Bayburt",
+        "city_slug": "bayburt",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "bilecik": {
+        "city": "Bilecik",
+        "city_slug": "bilecik",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "bingol": {
+        "city": "Bingöl",
+        "city_slug": "bingol",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "bitlis": {
+        "city": "Bitlis",
+        "city_slug": "bitlis",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "burdur": {
+        "city": "Burdur",
+        "city_slug": "burdur",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "cankiri": {
+        "city": "Çankırı",
+        "city_slug": "cankiri",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "corum": {
+        "city": "Çorum",
+        "city_slug": "corum",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "diyarbakir": {
+        "city": "Diyarbakır",
+        "city_slug": "diyarbakir",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "duzce": {
+        "city": "Düzce",
+        "city_slug": "duzce",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "edirne": {
+        "city": "Edirne",
+        "city_slug": "edirne",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "elazig": {
+        "city": "Elazığ",
+        "city_slug": "elazig",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "erzincan": {
+        "city": "Erzincan",
+        "city_slug": "erzincan",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "erzurum": {
+        "city": "Erzurum",
+        "city_slug": "erzurum",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "eskisehir": {
+        "city": "Eskişehir",
+        "city_slug": "eskisehir",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "gaziantep": {
+        "city": "Gaziantep",
+        "city_slug": "gaziantep",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "giresun": {
+        "city": "Giresun",
+        "city_slug": "giresun",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "gumushane": {
+        "city": "Gümüşhane",
+        "city_slug": "gumushane",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "hakkari": {
+        "city": "Hakkâri",
+        "city_slug": "hakkari",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "hatay": {
+        "city": "Hatay",
+        "city_slug": "hatay",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "igdir": {
+        "city": "Iğdır",
+        "city_slug": "igdir",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "isparta": {
+        "city": "Isparta",
+        "city_slug": "isparta",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "istanbul": {
+        "city": "İstanbul",
+        "city_slug": "istanbul",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "izmir": {
+        "city": "İzmir",
+        "city_slug": "izmir",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "kahramanmaras": {
+        "city": "Kahramanmaraş",
+        "city_slug": "kahramanmaras",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "karabuk": {
+        "city": "Karabük",
+        "city_slug": "karabuk",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "karaman": {
+        "city": "Karaman",
+        "city_slug": "karaman",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "kars": {
+        "city": "Kars",
+        "city_slug": "kars",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "kastamonu": {
+        "city": "Kastamonu",
+        "city_slug": "kastamonu",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "kirikkale": {
+        "city": "Kırıkkale",
+        "city_slug": "kirikkale",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "kirklareli": {
+        "city": "Kırklareli",
+        "city_slug": "kirklareli",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "kirsehir": {
+        "city": "Kırşehir",
+        "city_slug": "kirsehir",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "kilis": {
+        "city": "Kilis",
+        "city_slug": "kilis",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "konya": {
+        "city": "Konya",
+        "city_slug": "konya",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "kutahya": {
+        "city": "Kütahya",
+        "city_slug": "kutahya",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "malatya": {
+        "city": "Malatya",
+        "city_slug": "malatya",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "manisa": {
+        "city": "Manisa",
+        "city_slug": "manisa",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "mardin": {
+        "city": "Mardin",
+        "city_slug": "mardin",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "mersin": {
+        "city": "Mersin",
+        "city_slug": "mersin",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "mus": {
+        "city": "Muş",
+        "city_slug": "mus",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "nevsehir": {
+        "city": "Nevşehir",
+        "city_slug": "nevsehir",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "nigde": {
+        "city": "Niğde",
+        "city_slug": "nigde",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "ordu": {
+        "city": "Ordu",
+        "city_slug": "ordu",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "osmaniye": {
+        "city": "Osmaniye",
+        "city_slug": "osmaniye",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "rize": {
+        "city": "Rize",
+        "city_slug": "rize",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "sakarya": {
+        "city": "Sakarya",
+        "city_slug": "sakarya",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "sanliurfa": {
+        "city": "Şanlıurfa",
+        "city_slug": "sanliurfa",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "siirt": {
+        "city": "Siirt",
+        "city_slug": "siirt",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "sinop": {
+        "city": "Sinop",
+        "city_slug": "sinop",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "sivas": {
+        "city": "Sivas",
+        "city_slug": "sivas",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "sirnak": {
+        "city": "Şırnak",
+        "city_slug": "sirnak",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "tekirdag": {
+        "city": "Tekirdağ",
+        "city_slug": "tekirdag",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "tokat": {
+        "city": "Tokat",
+        "city_slug": "tokat",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "trabzon": {
+        "city": "Trabzon",
+        "city_slug": "trabzon",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "tunceli": {
+        "city": "Tunceli",
+        "city_slug": "tunceli",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "usak": {
+        "city": "Uşak",
+        "city_slug": "usak",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "van": {
+        "city": "Van",
+        "city_slug": "van",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "yalova": {
+        "city": "Yalova",
+        "city_slug": "yalova",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "yozgat": {
+        "city": "Yozgat",
+        "city_slug": "yozgat",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
+        }
+      },
+      "zonguldak": {
+        "city": "Zonguldak",
+        "city_slug": "zonguldak",
+        "date": "2026-12-07",
+        "breakfast": {
+          "items": [
+            "Haşlanmış Yumurta / Omlet",
+            "Beyaz Peynir / Kaşar Peynir",
+            "Siyah ve Yeşil Zeytin",
+            "Taze Ekmek & Simit",
+            "Sıcak Çay / Süt"
+          ],
+          "calories": 750,
+          "source": "standart_kyk",
+          "source_url": null
+        },
+        "dinner": {
+          "items": [
+            "Kremalı Tavuk Çorba / Mahluta Çorba",
+            "Kuru Fasulye / Sebze Sote",
+            "Mısırlı Pirinç Pilavı",
+            "Yoğurt",
+            "Ekmek Kadayıfı (Cevizli)",
+            "Çeyrek Ekmek",
+            "500 ml Su"
+          ],
+          "calories": 920,
+          "source": "syrblo_yedek",
+          "source_url": "https://github.com/Syrblo/telegram-kyk-menu-botu"
         }
       }
     },
@@ -7036,5 +7105,5 @@
       }
     }
   },
-  "last_updated": "2026-12-06T14:18:06.739658+03:00"
+  "last_updated": "2026-12-07T01:13:01.862480+03:00"
 }
