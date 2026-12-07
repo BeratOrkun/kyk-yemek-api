@@ -2,8 +2,12 @@ name: KYK Menu Sync
 
 on:
   schedule:
-    # Her gün TSI 06:00 (UTC 03:00), 12:00 (UTC 09:00), 18:00 (UTC 15:00)
-    - cron: '0 3,9,15 * * *'
+    # Her gün TSI 00:10 (UTC 21:10), 06:10, 12:10, 18:10.
+    # 00:10 çalışması yeni günün menüsünü gece yarısından hemen sonra alır
+    # (eskiden ilk çalışma 06:00'daydı; GitHub gecikmesiyle öğleden sonraya kayabiliyor,
+    # 81 ilin "bugün" menüsü saatlerce boş kalıyordu). Tam saat (:00) GitHub'da
+    # en yoğun an olduğu için :10 seçildi.
+    - cron: '10 21,3,9,15 * * *'
   workflow_dispatch: # GitHub UI üzerinden manuel tetikleme butonu
 
 permissions:
