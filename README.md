@@ -1,6 +1,6 @@
 # KYK Yemek Menü API & Otomatik Veri Dağıtım CDN'i
 
-Bu proje, herkese açık KYK menü kaynaklarından (`kykyemek.com`, `kykyurtmenu.com`, açık yurt havuzları) günlük yemek listelerini toplayan, hem **GitHub Actions ile sıfır sunucu maliyetli statik JSON CDN** sağlayan hem de istenirse **FastAPI REST API** olarak sunulabilen bağımsız bir servistir.
+Bu proje, herkese açık KYK menü kaynaklarından (`kepce.org`, `kykyurtmenu.com`) günlük yemek listelerini toplayan, hem **GitHub Actions ile sıfır sunucu maliyetli statik JSON CDN** sağlayan hem de istenirse **FastAPI REST API** olarak sunulabilen bağımsız bir servistir.
 
 ## ⚡ Canlı Statik JSON CDN (Ücretsiz & Sıfır Bekleme)
 Her gün GitHub Actions tarafından otomatik olarak güncellenen statik JSON dosyaları:
@@ -16,10 +16,10 @@ Her gün GitHub Actions tarafından otomatik olarak güncellenen statik JSON dos
 
 ## Veri Kaynakları ve Öncelik Sırası
 
-1. **kykyemek.com (Birincil Kaynak):** İllerin aylık kahvaltı ve akşam menülerini detaylı ve düzenli olarak yayınlayan ana kaynaktır.
-2. **kykyurtmenu.com (İkincil / Yedek):** Şehir ve öğün bazlı herkese açık sayfalar üzerinden ek illerin verilerini çeker.
-3. **Açık Veri Havuzları (Yedek):** Henüz yerel listesi açıklanmamış iller için genel KYK standart menü yedeğini sağlar.
-4. **Manuel Yönetici Girişi:** Özel durumlarda API üzerinden elle menü düzeltmesi yapılabilir.
+1. **[kepce.org](https://kepce.org) açık API'si (birincil kaynak):** onaylı kahvaltı ve akşam menüleri. Şartları: ticari olmayan kullanım, tanımlı User-Agent ile saatte en fazla 30 istek ve görünür kepce.org bağlantısı.
+2. **kykyurtmenu.com:** kepce.org'da olmayan birkaç il.
+
+Menüsü bulunamayan il için uydurma ya da başka ilin menüsü yazılmaz. Kaynak yanıt vermezse daha önce alınan gerçek menü korunur.
 
 ## İçerik
 
