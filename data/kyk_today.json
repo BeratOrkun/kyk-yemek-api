@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T12:45:02.867791+03:00",
+  "last_updated": "2026-12-26T22:23:33.069869+03:00",
   "date": "2026-12-26",
   "total_cities_with_menu": 28,
   "sources": [
@@ -548,7 +548,7 @@
       "dinner": {
         "items": [
           "Ezogelin Çorbası / Brokoli Çorbası",
-          "Tavuk Köfte / Kabak Yemeği / Adana Kebap",
+          "Tavuk Köfte / Adana Kebap / Kabak Yemeği",
           "Sade-Salçalı Makarna",
           "Çiğ Köfte",
           "Su",
@@ -589,7 +589,7 @@
       "dinner": {
         "items": [
           "Ezogelin Çorbası / Mısır Çorbası",
-          "Çıtır Tavuk / Çiğ Köfte (Marul ile)",
+          "Çıtır Tavuk",
           "Spagetti Napoliten",
           "Rus Salatası",
           "Su",
