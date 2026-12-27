@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T13:04:26.081719+03:00",
+  "last_updated": "2026-12-27T22:38:33.361789+03:00",
   "date": "2026-12-27",
   "total_cities_with_menu": 28,
   "sources": [
@@ -329,7 +329,7 @@
         "items": [
           "Peynirli Omlet",
           "Patates Salatası",
-          "Çikolatalı / Peynirli / Patatesli Milföy Börek",
+          "Çikolatalı / Patatesli Milföy Börek / Peynirli",
           "Kaşar Peyniri",
           "Siyah Zeytin / Yeşil Zeytin",
           "Su",
@@ -423,7 +423,7 @@
       "dinner": {
         "items": [
           "Köylü Çorbası / Yayla Çorbası",
-          "Macar Gulaş / Tavuk Sote / Ratatuy",
+          "Macar Gulaş / Ratatuy / Tavuk Sote",
           "Tereyağlı Pirinç Pilavı",
           "Coleslaw Salatası",
           "Su",
@@ -446,7 +446,7 @@
       "dinner": {
         "items": [
           "Dört Kaşık Çorbası",
-          "Tas Kebap / Tavuk Baget / Mevsim Türlü",
+          "Tas Kebap / Mevsim Türlü / Tavuk Baget",
           "Domatesli Pirinç Pilavı",
           "Tere-Roka Salata",
           "Ekmek",
@@ -604,7 +604,7 @@
       "dinner": {
         "items": [
           "Ezogelin Çorbası / Anadolu Çorbası",
-          "Orman Kebabı / Patlıcan Çullama / Hardal Soslu Tavuk",
+          "Orman Kebabı / Hardal Soslu Tavuk / Patlıcan Çullama",
           "Nohutlu Pirinç Pilavı",
           "Yeşil Salata",
           "Su",
