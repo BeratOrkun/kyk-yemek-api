@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-29T13:45:42.043224+03:00",
-  "date": "2026-12-29",
-  "total_cities_with_menu": 28,
+  "last_updated": "2026-12-30T00:48:00.388442+03:00",
+  "date": "2026-12-30",
+  "total_cities_with_menu": 20,
   "sources": [
     "kepce",
     "kykyurtmenu"
@@ -10,13 +10,13 @@
     "burdur": {
       "city": "Burdur",
       "city_slug": "burdur",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "breakfast": {
         "items": [
-          "Sucuklu Omlet",
-          "Patates Kavurması",
-          "Pişi + Reçel",
-          "Beyaz Peynir",
+          "Haşlanmış Yumurta",
+          "Kaşarlı Mantar",
+          "Karışık Pizza",
+          "Labne Peynir",
           "Siyah Zeytin / Yeşil Zeytin",
           "Su",
           "Ekmek",
@@ -32,11 +32,10 @@
       },
       "dinner": {
         "items": [
-          "Yayla Çorbası / Erişteli Yeşil Mercimek Çorbası",
-          "Kuru Fasulye / Mevsim Türlü",
-          "Şehriyeli Pirinç Pilavı",
-          "Trileçe",
-          "Turşu",
+          "Tarhana Çorbası / Sebze Çorbası",
+          "Tavuklu Adana Kebap + Lavaş + Domates Soğan Maydanoz Söğüş / Karnabahar Kızartması + Yoğurt",
+          "Soslu Makarna",
+          "Brokoli Salatası",
           "Su",
           "Ekmek"
         ],
@@ -52,306 +51,13 @@
     "isparta": {
       "city": "Isparta",
       "city_slug": "isparta",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "breakfast": {
         "items": [
-          "Sucuklu Omlet",
-          "Patates Kavurması",
-          "Pişi + Reçel",
-          "Beyaz Peynir",
-          "Siyah Zeytin / Yeşil Zeytin",
-          "Su",
-          "Ekmek",
-          "Çay / Bitki Çayı"
-        ],
-        "calories": null,
-        "calorie_range": [
-          650,
-          850
-        ],
-        "source": "kepce",
-        "source_url": "https://kepce.org"
-      },
-      "dinner": {
-        "items": [
-          "Mercimek Çorbası / Tavuk Çorbası",
-          "Kuru Fasulye / Çıtır Kabak Kızartma",
-          "Şehriyeli Bulgur Pilavı",
-          "Cevizli Kadayıf",
-          "Karışık Turşu",
-          "Su",
-          "Ekmek"
-        ],
-        "calories": null,
-        "calorie_range": [
-          1100,
-          1500
-        ],
-        "source": "kepce",
-        "source_url": "https://kepce.org"
-      }
-    },
-    "eskisehir": {
-      "city": "Eskişehir",
-      "city_slug": "eskisehir",
-      "date": "2026-12-29",
-      "breakfast": {
-        "items": [
-          "Sucuklu Omlet",
-          "Patates Kavurması",
-          "Sade Kek + Reçel",
-          "Beyaz Peynir",
-          "Siyah Zeytin / Yeşil Zeytin",
-          "Su",
-          "Ekmek",
-          "Çay / Bitki Çayı"
-        ],
-        "calories": null,
-        "calorie_range": [
-          650,
-          850
-        ],
-        "source": "kepce",
-        "source_url": "https://kepce.org"
-      },
-      "dinner": {
-        "items": [
-          "Düğün Çorbası / Tarhana Çorbası",
-          "Etsiz Kuru Fasulye / Kabak Mücver + Yoğurt",
-          "Şehriyeli Pirinç Pilavı",
-          "Cevizli Baklava",
-          "Karışık Turşu",
-          "Su",
-          "Ekmek"
-        ],
-        "calories": null,
-        "calorie_range": [
-          1100,
-          1500
-        ],
-        "source": "kepce",
-        "source_url": "https://kepce.org"
-      }
-    },
-    "erzurum": {
-      "city": "Erzurum",
-      "city_slug": "erzurum",
-      "date": "2026-12-29",
-      "breakfast": {
-        "items": [
-          "Sucuklu Omlet",
-          "Patates Kavurması",
-          "Pişi + Reçel",
-          "Beyaz Peynir",
-          "Siyah Zeytin / Yeşil Zeytin",
-          "Su",
-          "Ekmek",
-          "Çay / Bitki Çayı"
-        ],
-        "calories": null,
-        "calorie_range": [
-          650,
-          850
-        ],
-        "source": "kepce",
-        "source_url": "https://kepce.org"
-      },
-      "dinner": {
-        "items": [
-          "Tavuk Çorbası / Ayran Aşı Çorbası",
-          "Zeytinyağlı Barbunya Yemeği / Yumurtalı Ispanak Yemeği",
-          "Soslu Yoğurtlu Mantı (Etli)",
-          "Kemalpaşa Tatlısı",
-          "Mevsim Salata",
-          "Su",
-          "Ekmek"
-        ],
-        "calories": null,
-        "calorie_range": [
-          1100,
-          1500
-        ],
-        "source": "kepce",
-        "source_url": "https://kepce.org"
-      }
-    },
-    "konya": {
-      "city": "Konya",
-      "city_slug": "konya",
-      "date": "2026-12-29",
-      "breakfast": {
-        "items": [
-          "Sucuklu Omlet",
-          "Patates Kavurması",
-          "Pişi + Reçel",
-          "Beyaz Peynir",
-          "Siyah Zeytin / Yeşil Zeytin",
-          "Su",
-          "Ekmek",
-          "Çay / Bitki Çayı"
-        ],
-        "calories": null,
-        "calorie_range": [
-          650,
-          850
-        ],
-        "source": "kepce",
-        "source_url": "https://kepce.org"
-      },
-      "dinner": {
-        "items": [
-          "Ezogelin Çorbası / Kremalı Sebze Çorbası",
-          "Nohut Yemeği / Karnabahar Kızartması + Yoğurt",
-          "Şehriyeli Pirinç Pilavı",
-          "Kadayıf(cevizli)",
-          "Turşu",
-          "Su",
-          "Ekmek"
-        ],
-        "calories": null,
-        "calorie_range": [
-          1100,
-          1500
-        ],
-        "source": "kepce",
-        "source_url": "https://kepce.org"
-      }
-    },
-    "tokat": {
-      "city": "Tokat",
-      "city_slug": "tokat",
-      "date": "2026-12-29",
-      "breakfast": {
-        "items": [
-          "Sucuklu Omlet",
-          "Patates Kavurması",
-          "Pişi + Reçel",
-          "Beyaz Peynir",
-          "Siyah Zeytin / Yeşil Zeytin",
-          "Su",
-          "Ekmek",
-          "Çay / Bitki Çayı"
-        ],
-        "calories": null,
-        "calorie_range": [
-          650,
-          850
-        ],
-        "source": "kepce",
-        "source_url": "https://kepce.org"
-      },
-      "dinner": {
-        "items": [
-          "Şehriye Çorbası / Tutmaç Çorbası",
-          "Terbiyeli Et Haşlama / Taze Fasulye Yemeği / Terbiyeli Tavuk Baget Haşlama",
-          "Nohutlu Bulgur Pilavı",
-          "Puding",
-          "Turşu",
-          "Su",
-          "Ekmek"
-        ],
-        "calories": null,
-        "calorie_range": [
-          1100,
-          1500
-        ],
-        "source": "kepce",
-        "source_url": "https://kepce.org"
-      }
-    },
-    "kirklareli": {
-      "city": "Kırklareli",
-      "city_slug": "kirklareli",
-      "date": "2026-12-29",
-      "breakfast": {
-        "items": [
-          "Sucuklu Omlet",
-          "Patates Kavurması",
-          "Pişi + Reçel",
-          "Beyaz Peynir",
-          "Siyah Zeytin / Yeşil Zeytin",
-          "Su",
-          "Ekmek",
-          "Çay / Bitki Çayı"
-        ],
-        "calories": null,
-        "calorie_range": [
-          650,
-          850
-        ],
-        "source": "kepce",
-        "source_url": "https://kepce.org"
-      },
-      "dinner": {
-        "items": [
-          "Ezogelin Çorbası / Arabaşı Çorbası",
-          "Etsiz Kuru Fasulye / Taze Fasulye Yemeği",
-          "Şehriye Pirinç Pilavı",
-          "Cevizli Baklava",
-          "Karışık Turşu(susuz)",
-          "Su",
-          "Ekmek"
-        ],
-        "calories": null,
-        "calorie_range": [
-          1100,
-          1500
-        ],
-        "source": "kepce",
-        "source_url": "https://kepce.org"
-      }
-    },
-    "istanbul": {
-      "city": "İstanbul",
-      "city_slug": "istanbul",
-      "date": "2026-12-29",
-      "breakfast": {
-        "items": [
-          "Sucuklu Omlet",
-          "Patates Kavurması",
-          "Pişi + Reçel",
-          "Beyaz Peynir",
-          "Siyah Zeytin / Yeşil Zeytin",
-          "Su",
-          "Ekmek",
-          "Çay / Bitki Çayı"
-        ],
-        "calories": null,
-        "calorie_range": [
-          650,
-          850
-        ],
-        "source": "kepce",
-        "source_url": "https://kepce.org"
-      },
-      "dinner": {
-        "items": [
-          "Mercimek Çorbası / Yüksük Çorbası",
-          "Kıymalı Tirit Kebabı / Beşamel Soslu Sebze Graten / Sebzeli Tavuk Kavurma",
-          "Bulgur Pilavı",
-          "Kaşık Salata",
-          "Su",
-          "Ekmek"
-        ],
-        "calories": null,
-        "calorie_range": [
-          1100,
-          1500
-        ],
-        "source": "kepce",
-        "source_url": "https://kepce.org"
-      }
-    },
-    "sakarya": {
-      "city": "Sakarya",
-      "city_slug": "sakarya",
-      "date": "2026-12-29",
-      "breakfast": {
-        "items": [
-          "Sucuklu Omlet",
-          "Patates Kavurması",
-          "Pişi + Reçel",
-          "Beyaz Peynir",
+          "Haşlanmış Yumurta",
+          "Közlenmiş Domates-Biber Sosu",
+          "Karışık Pizza",
+          "Labne Peynir",
           "Siyah Zeytin / Yeşil Zeytin",
           "Su",
           "Ekmek",
@@ -368,10 +74,9 @@
       "dinner": {
         "items": [
           "Tarhana Çorbası / Düğün Çorbası",
-          "Nohut Yemeği / Karnabahar Kızartması",
-          "Arpa Şehriyeli Pirinç Pilavı",
-          "Cevizli Baklava-Kadayıf",
-          "Karışık Turşu",
+          "Şinitzel + Elma Dilim Patates / Lahana Sarma",
+          "Yoğurtlu Soslu Mantı Makarna",
+          "Ege Salata",
           "Su",
           "Ekmek"
         ],
@@ -384,55 +89,16 @@
         "source_url": "https://kepce.org"
       }
     },
-    "ankara": {
-      "city": "Ankara",
-      "city_slug": "ankara",
-      "date": "2026-12-29",
+    "eskisehir": {
+      "city": "Eskişehir",
+      "city_slug": "eskisehir",
+      "date": "2026-12-30",
       "breakfast": {
         "items": [
-          "Sucuklu Omlet",
-          "Patates Kavurması",
-          "Dereotlu Poğaça",
-          "Beyaz Peynir",
-          "Siyah Zeytin / Yeşil Zeytin",
-          "Su",
-          "Ekmek",
-          "Çay / Bitki Çayı"
-        ],
-        "calories": 781,
-        "calorie_range": null,
-        "source": "kepce",
-        "source_url": "https://kepce.org"
-      },
-      "dinner": {
-        "items": [
-          "Şehriye Çorbası / Etli Düğün Çorbası",
-          "Etsiz Nohut Yemeği / İmam Bayıldı",
-          "Garnitürlü Pirinç Pilavı",
-          "Cevizli Baklava / Kadayıf",
-          "Turşu",
-          "Su",
-          "Ekmek"
-        ],
-        "calories": null,
-        "calorie_range": [
-          1100,
-          1500
-        ],
-        "source": "kepce",
-        "source_url": "https://kepce.org"
-      }
-    },
-    "antalya": {
-      "city": "Antalya",
-      "city_slug": "antalya",
-      "date": "2026-12-29",
-      "breakfast": {
-        "items": [
-          "Sucuklu Omlet",
-          "Patates Kavurması",
-          "Sade Açma + Reçel",
-          "Beyaz Peynir",
+          "Haşlanmış Yumurta",
+          "Lorlu Biber Kızartma",
+          "Tepsi Kumpir",
+          "Labne Peynir",
           "Siyah Zeytin / Yeşil Zeytin",
           "Su",
           "Ekmek",
@@ -448,11 +114,10 @@
       },
       "dinner": {
         "items": [
-          "Tavuk Çorbası / Tarhana Çorbası",
-          "Kuru Fasulye / Portakallı Kereviz Yemeği",
-          "Şehriyeli Pirinç Pilavı",
-          "Cevizli Soğuk Baklava",
-          "Karışık Turşu",
+          "Ezogelin Çorbası / Toyga Çorbası",
+          "Tavuk Şinitzel + Elma Dilim Patates / Şakşuka + Yoğurt",
+          "Soslu Makarna",
+          "Brokoli / Çoban Salata",
           "Su",
           "Ekmek"
         ],
@@ -465,82 +130,16 @@
         "source_url": "https://kepce.org"
       }
     },
-    "erzincan": {
-      "city": "Erzincan",
-      "city_slug": "erzincan",
-      "date": "2026-12-29",
-      "breakfast": null,
-      "dinner": {
-        "items": [
-          "Tarhana Çorbası",
-          "Etsiz Nohut Yemeği / Pırasa Yemeği",
-          "Bulgur Pilavı",
-          "Erzincan Kesme Kadayıf",
-          "Turşu",
-          "Ekmek",
-          "Su"
-        ],
-        "calories": null,
-        "calorie_range": [
-          1100,
-          1500
-        ],
-        "source": "kepce",
-        "source_url": "https://kepce.org"
-      }
-    },
-    "gaziantep": {
-      "city": "Gaziantep",
-      "city_slug": "gaziantep",
-      "date": "2026-12-29",
+    "erzurum": {
+      "city": "Erzurum",
+      "city_slug": "erzurum",
+      "date": "2026-12-30",
       "breakfast": {
         "items": [
-          "Sucuklu Omlet",
-          "Patates Kavurması",
-          "Pişi + Reçel",
-          "Beyaz Peynir",
-          "Siyah Zeytin / Yeşil Zeytin",
-          "Su",
-          "Ekmek",
-          "Çay / Bitki Çayı"
-        ],
-        "calories": null,
-        "calorie_range": [
-          650,
-          850
-        ],
-        "source": "kepce",
-        "source_url": "https://kepce.org"
-      },
-      "dinner": {
-        "items": [
-          "Sıcak Dövme Çorbası / Sebze Çorbası",
-          "Etsiz Kuru Fasulye / Soslu Karışık Kızartma",
-          "Arpa Şehriyeli Pirinç Pilavı",
-          "Sütlü İrmik Tatlısı",
-          "Karışık Turşu",
-          "Su",
-          "Ekmek"
-        ],
-        "calories": null,
-        "calorie_range": [
-          1100,
-          1500
-        ],
-        "source": "kepce",
-        "source_url": "https://kepce.org"
-      }
-    },
-    "karabuk": {
-      "city": "Karabük",
-      "city_slug": "karabuk",
-      "date": "2026-12-29",
-      "breakfast": {
-        "items": [
-          "Sucuklu Omlet",
-          "Patates Kavurması",
-          "Pişi + Reçel",
-          "Beyaz Peynir",
+          "Haşlanmış Yumurta",
+          "Zeytin Salatası",
+          "Peynirli / Patatesli Börek / Ispanaklı",
+          "Labne Peynir",
           "Siyah Zeytin / Yeşil Zeytin",
           "Su",
           "Ekmek",
@@ -557,10 +156,9 @@
       "dinner": {
         "items": [
           "Mercimek Çorbası / Domates Çorbası",
-          "Barbunya Yemeği / Tepsi Kumpir",
-          "Tereyağlı Şehriyeli Pirinç Pilavı",
-          "Baklava-Kadayıf(cevizli / Fındıklı)",
-          "Turşu",
+          "Hamburger (90 g Hamburger Ekmeği + Domates + Marul + Turşu) / Karnabahar Yemeği",
+          "Patates Kızartması + Paket Ketçap + Mayonez",
+          "Ayran / Meyve Suyu",
           "Su",
           "Ekmek"
         ],
@@ -573,16 +171,54 @@
         "source_url": "https://kepce.org"
       }
     },
-    "kahramanmaras": {
-      "city": "Kahramanmaraş",
-      "city_slug": "kahramanmaras",
-      "date": "2026-12-29",
+    "konya": {
+      "city": "Konya",
+      "city_slug": "konya",
+      "date": "2026-12-30",
       "breakfast": {
         "items": [
-          "Sucuklu Omlet",
-          "Patates Kavurması",
-          "Pişi + Reçel",
-          "Beyaz Peynir",
+          "Haşlanmış Yumurta",
+          "Kakaolu Kek",
+          "Karışık Pizza",
+          "Labne Peynir",
+          "Siyah Zeytin / Yeşil Zeytin",
+          "Su",
+          "Ekmek",
+          "Çay / Bitki Çayı"
+        ],
+        "calories": 622,
+        "calorie_range": null,
+        "source": "kepce",
+        "source_url": "https://kepce.org"
+      },
+      "dinner": {
+        "items": [
+          "Mercimek Çorbası / Köylüm Çorbası",
+          "Tavuk Tantuni + Lavaş + Ezme / Patlıcan Çığırtma",
+          "Soslu Makarna",
+          "Çoban Salata",
+          "Su",
+          "Ekmek"
+        ],
+        "calories": null,
+        "calorie_range": [
+          1100,
+          1500
+        ],
+        "source": "kepce",
+        "source_url": "https://kepce.org"
+      }
+    },
+    "tokat": {
+      "city": "Tokat",
+      "city_slug": "tokat",
+      "date": "2026-12-30",
+      "breakfast": {
+        "items": [
+          "Haşlanmış Yumurta",
+          "Domates Soslu Biber Kızartması",
+          "Karışık Pizza",
+          "Labne Peynir",
           "Siyah Zeytin / Yeşil Zeytin",
           "Su",
           "Ekmek",
@@ -598,11 +234,10 @@
       },
       "dinner": {
         "items": [
-          "Salçalı Tavuklu Şehriye / Mahluta Çorbası",
-          "Etsiz Kuru Fasulye / Mantar Sote",
-          "Şehriyeli Pirinç Pilavı",
-          "Cevizli Kadayıf",
-          "Turşu",
+          "Domates Çorbası / Yayla Çorbası",
+          "Tavuk Şiş + Kroket / Biber Dolma",
+          "Soslu Makarna",
+          "Çoban Salata",
           "Su",
           "Ekmek"
         ],
@@ -615,16 +250,57 @@
         "source_url": "https://kepce.org"
       }
     },
-    "bolu": {
-      "city": "Bolu",
-      "city_slug": "bolu",
-      "date": "2026-12-29",
+    "kirklareli": {
+      "city": "Kırklareli",
+      "city_slug": "kirklareli",
+      "date": "2026-12-30",
       "breakfast": {
         "items": [
-          "Sucuklu Omlet",
-          "Patates Kavurması",
-          "Pişi + Reçel",
-          "Beyaz Peynir",
+          "Haşlanmış Yumurta",
+          "Ekşimlikli Biber",
+          "Karışık Pizza",
+          "Labne Peynir",
+          "Siyah Zeytin / Yeşil Zeytin",
+          "Su",
+          "Ekmek",
+          "Çay / Bitki Çayı"
+        ],
+        "calories": null,
+        "calorie_range": [
+          650,
+          850
+        ],
+        "source": "kepce",
+        "source_url": "https://kepce.org"
+      },
+      "dinner": {
+        "items": [
+          "Mercimek Çorbası / Cennet Çorbası",
+          "Yoğurtlu Tavuk Çökertme / Bezelye Yemeği",
+          "Peynirli Makarna",
+          "Çoban Salata",
+          "Su",
+          "Ekmek"
+        ],
+        "calories": null,
+        "calorie_range": [
+          1100,
+          1500
+        ],
+        "source": "kepce",
+        "source_url": "https://kepce.org"
+      }
+    },
+    "istanbul": {
+      "city": "İstanbul",
+      "city_slug": "istanbul",
+      "date": "2026-12-30",
+      "breakfast": {
+        "items": [
+          "Haşlanmış Yumurta",
+          "Mevsim Sebzeleri Söğüş",
+          "Karışık Pizza",
+          "Labne Peynir",
           "Siyah Zeytin / Yeşil Zeytin",
           "Su",
           "Ekmek",
@@ -641,10 +317,317 @@
       "dinner": {
         "items": [
           "Ezogelin Çorbası / Düğün Çorbası",
-          "Nohut Yemeği / Karnabahar-Brokoli Graten",
-          "Sade Bulgur Pilavı",
-          "Cevizli Kadayıf",
+          "Kuru Fasulye / Karnabahar Kızartması + Yoğurt",
+          "Pirinç Pilavı",
+          "Halka Tatlısı / Tulumba Tatlısı",
           "Turşu",
+          "Su",
+          "Ekmek"
+        ],
+        "calories": null,
+        "calorie_range": [
+          1100,
+          1500
+        ],
+        "source": "kepce",
+        "source_url": "https://kepce.org"
+      }
+    },
+    "sakarya": {
+      "city": "Sakarya",
+      "city_slug": "sakarya",
+      "date": "2026-12-30",
+      "breakfast": {
+        "items": [
+          "Haşlanmış Yumurta",
+          "Kızarmış Peynir Çubukları / Patates Kroket",
+          "Karışık Pizza",
+          "Labne Peynir",
+          "Siyah Zeytin / Yeşil Zeytin",
+          "Su",
+          "Ekmek",
+          "Çay / Bitki Çayı"
+        ],
+        "calories": null,
+        "calorie_range": [
+          650,
+          850
+        ],
+        "source": "kepce",
+        "source_url": "https://kepce.org"
+      },
+      "dinner": {
+        "items": [
+          "Kırmızı Mercimek Çorbası / Tutmaç Çorbası",
+          "Piliç Roti + Elma Dilim Patates / Lavaşta Adana Kebap + Köz Sebze / Kuru Dolma",
+          "Köri Soslu Burgu Makarna",
+          "Çoban Salata",
+          "Su",
+          "Ekmek"
+        ],
+        "calories": null,
+        "calorie_range": [
+          1100,
+          1500
+        ],
+        "source": "kepce",
+        "source_url": "https://kepce.org"
+      }
+    },
+    "ankara": {
+      "city": "Ankara",
+      "city_slug": "ankara",
+      "date": "2026-12-30",
+      "breakfast": {
+        "items": [
+          "Haşlanmış Yumurta",
+          "Portakal",
+          "Karışık Pizza",
+          "Labne Peynir",
+          "Siyah Zeytin / Yeşil Zeytin",
+          "Su",
+          "Ekmek",
+          "Çay / Bitki Çayı"
+        ],
+        "calories": null,
+        "calorie_range": [
+          650,
+          850
+        ],
+        "source": "kepce",
+        "source_url": "https://kepce.org"
+      },
+      "dinner": {
+        "items": [
+          "Tarhana Çorbası / Kremalı Sebze Çorbası",
+          "Tavuk Tantuni + Lavaş + Sumaklı Soğan Salatası / Taze Fasulye Yemeği",
+          "Salçalı Bulgur Pilavı",
+          "Mevsim Salata",
+          "Su",
+          "Ekmek"
+        ],
+        "calories": null,
+        "calorie_range": [
+          1100,
+          1500
+        ],
+        "source": "kepce",
+        "source_url": "https://kepce.org"
+      }
+    },
+    "antalya": {
+      "city": "Antalya",
+      "city_slug": "antalya",
+      "date": "2026-12-30",
+      "breakfast": {
+        "items": [
+          "Kavurmalı Yumurta",
+          "Çeri Domates + Salatalık + Havuç",
+          "Karışık Pizza",
+          "Labne Peynir",
+          "Siyah Zeytin / Yeşil Zeytin",
+          "Su",
+          "Ekmek",
+          "Çay / Bitki Çayı"
+        ],
+        "calories": null,
+        "calorie_range": [
+          650,
+          850
+        ],
+        "source": "kepce",
+        "source_url": "https://kepce.org"
+      },
+      "dinner": {
+        "items": [
+          "Kaşarlı Domates Çorbası / Anadolu Çorbası",
+          "Tavuk Fajita / Karışık Kızartma",
+          "Kekikli Penne Makarna",
+          "Akdeniz Salatası",
+          "Su",
+          "Ekmek"
+        ],
+        "calories": null,
+        "calorie_range": [
+          1100,
+          1500
+        ],
+        "source": "kepce",
+        "source_url": "https://kepce.org"
+      }
+    },
+    "erzincan": {
+      "city": "Erzincan",
+      "city_slug": "erzincan",
+      "date": "2026-12-30",
+      "breakfast": null,
+      "dinner": {
+        "items": [
+          "Mercimek Çorbası",
+          "Tavuk Külbastı / Karışık Dolma + Yoğurt",
+          "Makarna",
+          "Kaşık Salata",
+          "Ekmek",
+          "Su"
+        ],
+        "calories": null,
+        "calorie_range": [
+          1100,
+          1500
+        ],
+        "source": "kepce",
+        "source_url": "https://kepce.org"
+      }
+    },
+    "gaziantep": {
+      "city": "Gaziantep",
+      "city_slug": "gaziantep",
+      "date": "2026-12-30",
+      "breakfast": {
+        "items": [
+          "Haşlanmış Yumurta",
+          "Karışık Kızartma",
+          "Karışık Pizza",
+          "Labne Peynir",
+          "Siyah Zeytin / Yeşil Zeytin",
+          "Su",
+          "Ekmek",
+          "Çay / Bitki Çayı"
+        ],
+        "calories": null,
+        "calorie_range": [
+          650,
+          850
+        ],
+        "source": "kepce",
+        "source_url": "https://kepce.org"
+      },
+      "dinner": {
+        "items": [
+          "Çeşmi Nigar Çorbası / Düğün Çorbası",
+          "Tavuk Tandır / Yoğurtlu Karnabahar Kızartma",
+          "Salçalı Bulgur Pilavı",
+          "Karışık Salata",
+          "Su",
+          "Ekmek"
+        ],
+        "calories": null,
+        "calorie_range": [
+          1100,
+          1500
+        ],
+        "source": "kepce",
+        "source_url": "https://kepce.org"
+      }
+    },
+    "karabuk": {
+      "city": "Karabük",
+      "city_slug": "karabuk",
+      "date": "2026-12-30",
+      "breakfast": {
+        "items": [
+          "Haşlanmış Yumurta",
+          "Menemen",
+          "Karışık Pizza",
+          "Labne Peynir",
+          "Siyah Zeytin / Yeşil Zeytin",
+          "Su",
+          "Ekmek",
+          "Çay / Bitki Çayı"
+        ],
+        "calories": 558,
+        "calorie_range": null,
+        "source": "kepce",
+        "source_url": "https://kepce.org"
+      },
+      "dinner": {
+        "items": [
+          "Ezogelin Çorbası / Ayran Aşı Çorbası",
+          "Tavuk Çökertme / Kadınbudu Köfte / Bamya Yemeği",
+          "Sade-Salçalı Makarna",
+          "Çoban Salata",
+          "Su",
+          "Ekmek"
+        ],
+        "calories": null,
+        "calorie_range": [
+          1100,
+          1500
+        ],
+        "source": "kepce",
+        "source_url": "https://kepce.org"
+      }
+    },
+    "kahramanmaras": {
+      "city": "Kahramanmaraş",
+      "city_slug": "kahramanmaras",
+      "date": "2026-12-30",
+      "breakfast": {
+        "items": [
+          "Haşlanmış Yumurta",
+          "Domatesli Biber Kavurma",
+          "Karışık Pizza",
+          "Labne Peynir",
+          "Siyah Zeytin / Yeşil Zeytin",
+          "Su",
+          "Ekmek",
+          "Çay / Bitki Çayı"
+        ],
+        "calories": null,
+        "calorie_range": [
+          650,
+          850
+        ],
+        "source": "kepce",
+        "source_url": "https://kepce.org"
+      },
+      "dinner": {
+        "items": [
+          "Ezogelin Çorbası / Lebeniye Çorbası",
+          "Haşlanmış Tavuk / Mevsim Türlü",
+          "Nohutlu Pirinç Pilavı",
+          "Ayran / Meyve Suyu",
+          "Su",
+          "Ekmek"
+        ],
+        "calories": null,
+        "calorie_range": [
+          1100,
+          1500
+        ],
+        "source": "kepce",
+        "source_url": "https://kepce.org"
+      }
+    },
+    "bolu": {
+      "city": "Bolu",
+      "city_slug": "bolu",
+      "date": "2026-12-30",
+      "breakfast": {
+        "items": [
+          "Haşlanmış Yumurta",
+          "Söğüş Sebze",
+          "Karışık Pizza",
+          "Labne Peynir",
+          "Siyah Zeytin / Yeşil Zeytin",
+          "Su",
+          "Ekmek",
+          "Çay / Bitki Çayı"
+        ],
+        "calories": null,
+        "calorie_range": [
+          650,
+          850
+        ],
+        "source": "kepce",
+        "source_url": "https://kepce.org"
+      },
+      "dinner": {
+        "items": [
+          "Tarhana Çorbası / Dört Kaşık Çorbası",
+          "Tavuk Fajita / Taze Fasulye Yemeği",
+          "Yoğurtlu Makarna",
+          "Kaşık Salata",
           "Su",
           "Ekmek"
         ],
@@ -660,30 +643,32 @@
     "trabzon": {
       "city": "Trabzon",
       "city_slug": "trabzon",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "breakfast": {
         "items": [
-          "Sucuklu Omlet",
-          "Patates Kavurması",
-          "Dereotlu Poğaça",
-          "Beyaz Peynir",
+          "Haşlanmış Yumurta",
+          "Krep",
+          "Karışık Pizza",
+          "Labne Peynir",
           "Siyah Zeytin / Yeşil Zeytin",
           "Su",
           "Ekmek",
           "Çay / Bitki Çayı"
         ],
-        "calories": 781,
-        "calorie_range": null,
+        "calories": null,
+        "calorie_range": [
+          650,
+          850
+        ],
         "source": "kepce",
         "source_url": "https://kepce.org"
       },
       "dinner": {
         "items": [
-          "Mercimek Çorbası / Şehriyeli Tavuk Suyu Çorbası",
-          "Nohut Yemeği veya Fırında Nohut Tava / Karnabahar Kızartması + Yoğurt",
-          "Pirinç Pilavı",
-          "Cevizli Baklava",
-          "Turşu",
+          "Ezogelin Çorbası / Mantar Çorbası",
+          "Tavuk Pirzola + Patates Kızartması / Soslu Karışık Kızartma",
+          "Şehriyeli Bulgur Pilavı / Makarna",
+          "Çoban Salata",
           "Su",
           "Ekmek"
         ],
@@ -699,13 +684,13 @@
     "izmir": {
       "city": "İzmir",
       "city_slug": "izmir",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "breakfast": {
         "items": [
-          "Sucuklu Omlet",
-          "Patates Kavurması",
-          "Pişi + Reçel",
-          "Beyaz Peynir",
+          "Haşlanmış Yumurta",
+          "Sade Kek",
+          "Karışık Pizza",
+          "Labne Peynir",
           "Siyah Zeytin / Yeşil Zeytin",
           "Su",
           "Ekmek",
@@ -721,11 +706,10 @@
       },
       "dinner": {
         "items": [
-          "Şehriye Çorbası / Terbiyeli Sebze Çorbası",
-          "Yeşil Mercimek Yemeği / Domates Soslu Karışık Kızartma",
-          "Arpa Şehriyeli Bulgur Pilavı",
-          "Cevizli Kadayıf",
-          "Karışık Turşu",
+          "Domates Çorbası / Yayla Çorbası",
+          "Tavuklu Çökertme Kebabı / Karnabahar Kızartması",
+          "Peynirli Makarna",
+          "Kaşık Salata",
           "Su",
           "Ekmek"
         ],
@@ -741,33 +725,29 @@
     "canakkale": {
       "city": "Çanakkale",
       "city_slug": "canakkale",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "breakfast": {
         "items": [
-          "Sucuklu Omlet",
-          "Patates Kavurması",
-          "Basma Pide",
-          "Beyaz Peynir",
+          "Haşlanmış Yumurta",
+          "Salçalı Sosis",
+          "Karışık Pizza",
+          "Labne Peynir",
           "Siyah Zeytin / Yeşil Zeytin",
           "Su",
           "Ekmek",
           "Çay / Bitki Çayı"
         ],
-        "calories": null,
-        "calorie_range": [
-          650,
-          850
-        ],
+        "calories": 702,
+        "calorie_range": null,
         "source": "kepce",
         "source_url": "https://kepce.org"
       },
       "dinner": {
         "items": [
-          "Salçalı Şehriye Çorbası / Düğün Çorbası",
-          "Nohut Yemeği / Karnabahar Kızartması + Yoğurt",
-          "Şehriyeli Pirinç Pilavı",
-          "Cevizli Baklava",
-          "Turşu",
+          "Köz Biber Çorbası / Tarhana Çorbası",
+          "Galeta Unlu Tavuk + Garnitür / Sebze Graten",
+          "Salçalı Makarna",
+          "Çoban Salata",
           "Su",
           "Ekmek"
         ],
@@ -783,33 +763,29 @@
     "sivas": {
       "city": "Sivas",
       "city_slug": "sivas",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "breakfast": {
         "items": [
-          "Sucuklu Omlet",
-          "Patates Kavurması",
-          "Pişi + Reçel",
-          "Beyaz Peynir",
+          "Haşlanmış Yumurta",
+          "Simit",
+          "Karışık Pizza",
+          "Labne Peynir",
           "Siyah Zeytin / Yeşil Zeytin",
           "Su",
           "Ekmek",
           "Çay / Bitki Çayı"
         ],
-        "calories": null,
-        "calorie_range": [
-          650,
-          850
-        ],
+        "calories": 727,
+        "calorie_range": null,
         "source": "kepce",
         "source_url": "https://kepce.org"
       },
       "dinner": {
         "items": [
-          "Mercimek Çorbası / Düğün Çorbası",
-          "Etsiz Kuru Fasulye / Biber Dolma + Lahana Sarma",
-          "Pirinç Pilavı / Makarna",
-          "Cevizli Baklava",
-          "Turşu",
+          "Ezogelin Çorbası / Sebze Çorbası",
+          "Elma Dilim Patates Garnili Tavuk Şinitzel / Mevsim Türlü",
+          "Soslu Makarna",
+          "Çoban Salata",
           "Su",
           "Ekmek"
         ],
@@ -820,246 +796,6 @@
         ],
         "source": "kepce",
         "source_url": "https://kepce.org"
-      }
-    },
-    "bursa": {
-      "city": "Bursa",
-      "city_slug": "bursa",
-      "date": "2026-12-29",
-      "breakfast": {
-        "items": [
-          "Sucuklu Omlet",
-          "Patates Kavurması",
-          "Pişi",
-          "Beyaz Peynir"
-        ],
-        "calories": null,
-        "source": "kykyurtmenu",
-        "source_url": "https://www.kykyurtmenu.com/bursa/kahvalti"
-      },
-      "dinner": {
-        "items": [
-          "Tavuk Çorba",
-          "Yayla Çorba",
-          "Kuru Fasulye Yemeği",
-          "İmambayıldı",
-          "Salçalı Bulgur Pilavı",
-          "Cevizli Kadayıf Tatlısı",
-          "Turşu"
-        ],
-        "calories": null,
-        "source": "kykyurtmenu",
-        "source_url": "https://www.kykyurtmenu.com/bursa/aksam"
-      }
-    },
-    "samsun": {
-      "city": "Samsun",
-      "city_slug": "samsun",
-      "date": "2026-12-29",
-      "breakfast": {
-        "items": [
-          "Sucuklu Omlet",
-          "Patates Kavurması",
-          "Pişi",
-          "Beyaz Peynir"
-        ],
-        "calories": null,
-        "source": "kykyurtmenu",
-        "source_url": "https://www.kykyurtmenu.com/samsun/kahvalti"
-      },
-      "dinner": {
-        "items": [
-          "Şehriye Çorba",
-          "Tavuk Suyu Çorba",
-          "Etsiz Nohut",
-          "Ratatuy",
-          "Şehriyeli Pirinç Pilavı",
-          "Baklava",
-          "Turşu"
-        ],
-        "calories": null,
-        "source": "kykyurtmenu",
-        "source_url": "https://www.kykyurtmenu.com/samsun/aksam"
-      }
-    },
-    "kayseri": {
-      "city": "Kayseri",
-      "city_slug": "kayseri",
-      "date": "2026-12-29",
-      "breakfast": {
-        "items": [
-          "Sucuklu Omlet",
-          "Patates Kavurması",
-          "Pişi",
-          "Beyaz Peynir"
-        ],
-        "calories": null,
-        "source": "kykyurtmenu",
-        "source_url": "https://www.kykyurtmenu.com/kayseri/kahvalti"
-      },
-      "dinner": {
-        "items": [
-          "Düğün Çorba",
-          "Domates Çorba",
-          "Etsiz Kurufasulye Yemeği",
-          "Ratatuy Yemeği",
-          "Şehriyeli Pirinç Pilavı",
-          "Soğuk Baklava",
-          "Turşu"
-        ],
-        "calories": null,
-        "source": "kykyurtmenu",
-        "source_url": "https://www.kykyurtmenu.com/kayseri/aksam"
-      }
-    },
-    "adana": {
-      "city": "Adana",
-      "city_slug": "adana",
-      "date": "2026-12-29",
-      "breakfast": {
-        "items": [
-          "Sucuklu Omlet",
-          "Patates Kavurması",
-          "Pişi + Reçel",
-          "Beyaz Peynir"
-        ],
-        "calories": null,
-        "source": "kykyurtmenu",
-        "source_url": "https://www.kykyurtmenu.com/adana/kahvalti"
-      },
-      "dinner": {
-        "items": [
-          "Tarhana Çorba",
-          "Düğün Çorba",
-          "Kuru Fasulye",
-          "Karnabahar Pane",
-          "Havuçlu Pirinç Pilavı",
-          "Baklava",
-          "Karışık Turşu"
-        ],
-        "calories": null,
-        "source": "kykyurtmenu",
-        "source_url": "https://www.kykyurtmenu.com/adana/aksam"
-      }
-    },
-    "kocaeli": {
-      "city": "Kocaeli",
-      "city_slug": "kocaeli",
-      "date": "2026-12-29",
-      "breakfast": {
-        "items": [
-          "Sucuklu Omlet",
-          "Patates Kavurması",
-          "Pişi + Reçel",
-          "Beyaz Peynir"
-        ],
-        "calories": null,
-        "source": "kykyurtmenu",
-        "source_url": "https://www.kykyurtmenu.com/kocaeli/kahvalti"
-      },
-      "dinner": {
-        "items": [
-          "Arabaşı Çorbası",
-          "Anadolu Çorbası",
-          "Etsiz Nohut Yemeği",
-          "İmambayıldı",
-          "Pirinç Pilavı",
-          "Ekmek Kadayıfı + Krema",
-          "Turşu"
-        ],
-        "calories": null,
-        "source": "kykyurtmenu",
-        "source_url": "https://www.kykyurtmenu.com/kocaeli/aksam"
-      }
-    },
-    "denizli": {
-      "city": "Denizli",
-      "city_slug": "denizli",
-      "date": "2026-12-29",
-      "breakfast": {
-        "items": [
-          "Sucuklu Omlet",
-          "Patates Kavurması",
-          "Pişi",
-          "Beyaz Peynir"
-        ],
-        "calories": null,
-        "source": "kykyurtmenu",
-        "source_url": "https://www.kykyurtmenu.com/denizli/kahvalti"
-      },
-      "dinner": {
-        "items": [
-          "Mercimek Çorba",
-          "Şehriye Çorba",
-          "Kuru Fasulye",
-          "Fırında Mevsim Türlü",
-          "Şehriyeli Pirinç Pilavı",
-          "Haşhaşlı Revani",
-          "Karışık Turşu"
-        ],
-        "calories": null,
-        "source": "kykyurtmenu",
-        "source_url": "https://www.kykyurtmenu.com/denizli/aksam"
-      }
-    },
-    "mugla": {
-      "city": "Muğla",
-      "city_slug": "mugla",
-      "date": "2026-12-29",
-      "breakfast": {
-        "items": [
-          "Sucuklu Omlet",
-          "Patates Kavurması",
-          "Sade Milföy + Çikolata",
-          "Beyaz Peynir"
-        ],
-        "calories": null,
-        "source": "kykyurtmenu",
-        "source_url": "https://www.kykyurtmenu.com/mugla/kahvalti"
-      },
-      "dinner": {
-        "items": [
-          "Tarhana Çorba",
-          "Terbiyeli Şehriye Çorbası",
-          "Tavuk Tantuni + Lavaş",
-          "İnegöl Köfte + Elma Dilim Patates",
-          "Karnabahar Pane + Yoğurt",
-          "Makarna",
-          "Brokoli Salatası"
-        ],
-        "calories": null,
-        "source": "kykyurtmenu",
-        "source_url": "https://www.kykyurtmenu.com/mugla/aksam"
-      }
-    },
-    "balikesir": {
-      "city": "Balıkesir",
-      "city_slug": "balikesir",
-      "date": "2026-12-29",
-      "breakfast": {
-        "items": [
-          "Sucuklu Omlet",
-          "Patates Kavurması",
-          "Pişi",
-          "Beyaz Peynir"
-        ],
-        "calories": null,
-        "source": "kykyurtmenu",
-        "source_url": "https://www.kykyurtmenu.com/balikesir/kahvalti"
-      },
-      "dinner": {
-        "items": [
-          "Tavuksuyu Çorba",
-          "Tarhana Çorba",
-          "Etsiz Kuru Fasulye Yemeği",
-          "Karışık Kızartma",
-          "Pirinç Pilavı",
-          "Sütlaç",
-          "Turşu"
-        ],
-        "calories": null,
-        "source": "kykyurtmenu",
-        "source_url": "https://www.kykyurtmenu.com/balikesir/aksam"
       }
     }
   }
