@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-30T00:48:00.388442+03:00",
+  "last_updated": "2026-12-30T13:33:59.802175+03:00",
   "date": "2026-12-30",
-  "total_cities_with_menu": 20,
+  "total_cities_with_menu": 28,
   "sources": [
     "kepce",
     "kykyurtmenu"
@@ -138,7 +138,7 @@
         "items": [
           "Haşlanmış Yumurta",
           "Zeytin Salatası",
-          "Peynirli / Patatesli Börek / Ispanaklı",
+          "Peynirli / Ispanaklı / Patatesli Börek",
           "Labne Peynir",
           "Siyah Zeytin / Yeşil Zeytin",
           "Su",
@@ -543,7 +543,7 @@
       "dinner": {
         "items": [
           "Ezogelin Çorbası / Ayran Aşı Çorbası",
-          "Tavuk Çökertme / Kadınbudu Köfte / Bamya Yemeği",
+          "Tavuk Çökertme / Bamya Yemeği / Kadınbudu Köfte",
           "Sade-Salçalı Makarna",
           "Çoban Salata",
           "Su",
@@ -796,6 +796,240 @@
         ],
         "source": "kepce",
         "source_url": "https://kepce.org"
+      }
+    },
+    "bursa": {
+      "city": "Bursa",
+      "city_slug": "bursa",
+      "date": "2026-12-30",
+      "breakfast": {
+        "items": [
+          "Haşlanmış Yumurta",
+          "Kapya ve Yeşil Biber Kızartma",
+          "Karışık Pizza",
+          "Labne Peynir"
+        ],
+        "calories": null,
+        "source": "kykyurtmenu",
+        "source_url": "https://www.kykyurtmenu.com/bursa/kahvalti"
+      },
+      "dinner": {
+        "items": [
+          "Mercimek Çorba",
+          "Kremalı Mantar Çorba",
+          "Tavuk Çökertme",
+          "Karışık Dolma + Yoğurt",
+          "Spagetti Napoliten",
+          "Karışık Salata"
+        ],
+        "calories": null,
+        "source": "kykyurtmenu",
+        "source_url": "https://www.kykyurtmenu.com/bursa/aksam"
+      }
+    },
+    "samsun": {
+      "city": "Samsun",
+      "city_slug": "samsun",
+      "date": "2026-12-30",
+      "breakfast": {
+        "items": [
+          "Haşlanmış Yumurta",
+          "Kaygana",
+          "Karışık Pizza",
+          "Labne Peynir"
+        ],
+        "calories": null,
+        "source": "kykyurtmenu",
+        "source_url": "https://www.kykyurtmenu.com/samsun/kahvalti"
+      },
+      "dinner": {
+        "items": [
+          "Yayla Çorba",
+          "Mantar Çorba",
+          "Tavuk Fajita",
+          "Karışık Sebze Kızartma + Yoğurt",
+          "Makarna + Sos",
+          "Gavurdağı Salata"
+        ],
+        "calories": null,
+        "source": "kykyurtmenu",
+        "source_url": "https://www.kykyurtmenu.com/samsun/aksam"
+      }
+    },
+    "kayseri": {
+      "city": "Kayseri",
+      "city_slug": "kayseri",
+      "date": "2026-12-30",
+      "breakfast": {
+        "items": [
+          "Haşlanmış Yumurta",
+          "Patates Kroket",
+          "Karışık Pizza",
+          "Labne Peynir"
+        ],
+        "calories": null,
+        "source": "kykyurtmenu",
+        "source_url": "https://www.kykyurtmenu.com/kayseri/kahvalti"
+      },
+      "dinner": {
+        "items": [
+          "Mahluta Çorba",
+          "Mısır Çorba",
+          "Şinitzel + Rus Salatası",
+          "Karışık Sebze Dolma + Yoğurt",
+          "Spagetti",
+          "Ege Salata"
+        ],
+        "calories": null,
+        "source": "kykyurtmenu",
+        "source_url": "https://www.kykyurtmenu.com/kayseri/aksam"
+      }
+    },
+    "adana": {
+      "city": "Adana",
+      "city_slug": "adana",
+      "date": "2026-12-30",
+      "breakfast": {
+        "items": [
+          "Haşlanmış Yumurta",
+          "Kakaolu Damla Çikolatalı Kurabiye",
+          "Karışık Pizza",
+          "Labne Peynir"
+        ],
+        "calories": null,
+        "source": "kykyurtmenu",
+        "source_url": "https://www.kykyurtmenu.com/adana/kahvalti"
+      },
+      "dinner": {
+        "items": [
+          "Mercimek Çorba",
+          "Dövme Çorba",
+          "Izgarada Tavuk Sarma",
+          "Sebze Graten",
+          "Salçalı Makarna",
+          "Çoban Salata + Ayran"
+        ],
+        "calories": null,
+        "source": "kykyurtmenu",
+        "source_url": "https://www.kykyurtmenu.com/adana/aksam"
+      }
+    },
+    "kocaeli": {
+      "city": "Kocaeli",
+      "city_slug": "kocaeli",
+      "date": "2026-12-30",
+      "breakfast": {
+        "items": [
+          "Haşlanmış Yumurta",
+          "Patates Kroket",
+          "Karışık Pizza",
+          "Labne Peynir"
+        ],
+        "calories": null,
+        "source": "kykyurtmenu",
+        "source_url": "https://www.kykyurtmenu.com/kocaeli/kahvalti"
+      },
+      "dinner": {
+        "items": [
+          "Domates Çorbası",
+          "Yayla Çorbası",
+          "Tavuk Tantuni",
+          "Soslu Karışık Kızartma + Yoğurt",
+          "Spagetti",
+          "Marul - Roka - Turp Salatası"
+        ],
+        "calories": null,
+        "source": "kykyurtmenu",
+        "source_url": "https://www.kykyurtmenu.com/kocaeli/aksam"
+      }
+    },
+    "denizli": {
+      "city": "Denizli",
+      "city_slug": "denizli",
+      "date": "2026-12-30",
+      "breakfast": {
+        "items": [
+          "Haşlanmış Yumurta",
+          "Pankek + Sürülebilir Çikolata",
+          "Karışık Pizza",
+          "Labne Peynir"
+        ],
+        "calories": null,
+        "source": "kykyurtmenu",
+        "source_url": "https://www.kykyurtmenu.com/denizli/kahvalti"
+      },
+      "dinner": {
+        "items": [
+          "Tarhana Çorba",
+          "Yayla Çorba",
+          "Fırın Somon",
+          "Püreli Macar Gulaş",
+          "Mantar Sote",
+          "Erişte Pilavı",
+          "Tahin Helva"
+        ],
+        "calories": null,
+        "source": "kykyurtmenu",
+        "source_url": "https://www.kykyurtmenu.com/denizli/aksam"
+      }
+    },
+    "mugla": {
+      "city": "Muğla",
+      "city_slug": "mugla",
+      "date": "2026-12-30",
+      "breakfast": {
+        "items": [
+          "Haşlanmış Yumurta",
+          "Yumurtasız Kısır",
+          "Labne Peynir",
+          "Beyaz Peynir"
+        ],
+        "calories": null,
+        "source": "kykyurtmenu",
+        "source_url": "https://www.kykyurtmenu.com/mugla/kahvalti"
+      },
+      "dinner": {
+        "items": [
+          "Domates Çorba",
+          "Tavuk Suyu Çorba",
+          "Etsiz Kuru Fasulye",
+          "Fırında Kaşarlı Mantar",
+          "Pirinç Pilavı",
+          "Baklava",
+          "Turşu"
+        ],
+        "calories": null,
+        "source": "kykyurtmenu",
+        "source_url": "https://www.kykyurtmenu.com/mugla/aksam"
+      }
+    },
+    "balikesir": {
+      "city": "Balıkesir",
+      "city_slug": "balikesir",
+      "date": "2026-12-30",
+      "breakfast": {
+        "items": [
+          "Haşlanmış Yumurta",
+          "Kek",
+          "Karışık Pizza",
+          "Labne Peynir"
+        ],
+        "calories": null,
+        "source": "kykyurtmenu",
+        "source_url": "https://www.kykyurtmenu.com/balikesir/kahvalti"
+      },
+      "dinner": {
+        "items": [
+          "Yüksük Çorba",
+          "Mercimek Çorba",
+          "Köri Soslu Tavuk",
+          "Biber Dolma",
+          "Mantı",
+          "Karışık Salata"
+        ],
+        "calories": null,
+        "source": "kykyurtmenu",
+        "source_url": "https://www.kykyurtmenu.com/balikesir/aksam"
       }
     }
   }
