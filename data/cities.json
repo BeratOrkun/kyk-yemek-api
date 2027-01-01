@@ -2,7 +2,7 @@
   {
     "name": "Adana",
     "slug": "adana",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Adıyaman",
@@ -32,7 +32,7 @@
   {
     "name": "Ankara",
     "slug": "ankara",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Antalya",
@@ -57,7 +57,7 @@
   {
     "name": "Balıkesir",
     "slug": "balikesir",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Bartın",
@@ -92,7 +92,7 @@
   {
     "name": "Bolu",
     "slug": "bolu",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Burdur",
@@ -102,7 +102,7 @@
   {
     "name": "Bursa",
     "slug": "bursa",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Çanakkale",
@@ -122,7 +122,7 @@
   {
     "name": "Denizli",
     "slug": "denizli",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Diyarbakır",
@@ -197,7 +197,7 @@
   {
     "name": "İstanbul",
     "slug": "istanbul",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "İzmir",
@@ -232,7 +232,7 @@
   {
     "name": "Kayseri",
     "slug": "kayseri",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Kırıkkale",
@@ -257,12 +257,12 @@
   {
     "name": "Kocaeli",
     "slug": "kocaeli",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Konya",
     "slug": "konya",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Kütahya",
@@ -292,7 +292,7 @@
   {
     "name": "Muğla",
     "slug": "mugla",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Muş",
@@ -327,12 +327,12 @@
   {
     "name": "Sakarya",
     "slug": "sakarya",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Samsun",
     "slug": "samsun",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Şanlıurfa",
@@ -352,7 +352,7 @@
   {
     "name": "Sivas",
     "slug": "sivas",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Şırnak",
@@ -372,7 +372,7 @@
   {
     "name": "Trabzon",
     "slug": "trabzon",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Tunceli",
