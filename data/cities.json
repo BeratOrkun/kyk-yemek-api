@@ -2,7 +2,7 @@
   {
     "name": "Adana",
     "slug": "adana",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Adıyaman",
@@ -57,7 +57,7 @@
   {
     "name": "Balıkesir",
     "slug": "balikesir",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Bartın",
@@ -102,7 +102,7 @@
   {
     "name": "Bursa",
     "slug": "bursa",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Çanakkale",
@@ -122,7 +122,7 @@
   {
     "name": "Denizli",
     "slug": "denizli",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Diyarbakır",
@@ -157,7 +157,7 @@
   {
     "name": "Eskişehir",
     "slug": "eskisehir",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Gaziantep",
@@ -202,7 +202,7 @@
   {
     "name": "İzmir",
     "slug": "izmir",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Kahramanmaraş",
@@ -232,7 +232,7 @@
   {
     "name": "Kayseri",
     "slug": "kayseri",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Kırıkkale",
@@ -257,7 +257,7 @@
   {
     "name": "Kocaeli",
     "slug": "kocaeli",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Konya",
@@ -292,7 +292,7 @@
   {
     "name": "Muğla",
     "slug": "mugla",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Muş",
@@ -332,7 +332,7 @@
   {
     "name": "Samsun",
     "slug": "samsun",
-    "has_today_menu": false
+    "has_today_menu": true
   },
   {
     "name": "Şanlıurfa",
